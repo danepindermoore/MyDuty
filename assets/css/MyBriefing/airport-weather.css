@@ -263,3 +263,83 @@
     padding-block: 5px 4px;
   }
 }
+
+/* Airport forecasts sit above the crew details; the map uses the full row height. */
+#mapScreen .map-layout { overflow: hidden; }
+.map-sidebar {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  scrollbar-color: #6c8ca9 #092448;
+  background: #092448;
+}
+#mapScreen .map-sidebar .map-weather { margin: 0; padding: 10px 12px; }
+#mapScreen .map-sidebar .flight-panel { overflow: visible; }
+#mapScreen .map-sidebar .map-weather-ticker { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+#mapScreen .map-sidebar .map-weather-card + .map-weather-card {
+  border-left: 0;
+  border-top: 1px solid #ffffff36;
+  padding: 8px 0 0;
+}
+@media (max-width: 560px) {
+  #mapScreen .map-layout { overflow: auto; }
+  .map-sidebar { overflow: visible; }
+  #mapScreen .map-sidebar .map-weather-ticker { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #mapScreen .map-sidebar .map-weather-card + .map-weather-card {
+    border-top: 0;
+    border-left: 1px solid #ffffff36;
+    padding: 0 0 0 8px;
+  }
+}
+
+.map-whatsapp-qr {
+  width: min(100%, 180px);
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 14px auto 0;
+  padding: 8px;
+  background: #fff;
+  color: #061a36;
+  text-align: center;
+  font-size: .66rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.map-whatsapp-qr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 5px;
+  image-rendering: pixelated;
+}
+
+/* Keep the return action alongside the airport forecasts. */
+#mapScreen .map-sidebar .map-weather {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 12px;
+}
+#mapScreen .map-weather-ticker { grid-column: 1; grid-row: 1; min-width: 0; }
+#mapScreen .map-weather-source { grid-column: 1; grid-row: 2; }
+#mapBack {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 96px;
+  padding: 10px;
+  border: 1px solid #7896b0;
+  background: #04152e;
+  color: #fff;
+  font: inherit;
+  font-size: .85rem;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: normal;
+  cursor: pointer;
+}
+#mapBack:hover { background: #004899; }
+#mapBack:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (min-width: 561px) and (max-width: 1100px) {
+  #mapScreen .map-sidebar .map-weather { column-gap: 6px; }
+  #mapBack { width: 76px; padding: 8px 5px; font-size: .75rem; }
+}

@@ -212,6 +212,7 @@ body:has(> #deck:not(.hidden)) > :is(.top, .fbp-subnav, .fbp-site-footer) { disp
 </style>
 <link rel="stylesheet" href="../assets/css/fbp-shared.css?v=7">
 <link rel="stylesheet" href="../assets/css/MyBriefing/airport-weather.css">
+<link rel="stylesheet" href="../assets/css/MyBriefing/route-turbulence.css">
 <script src="../assets/js/fbp-shared.js?v=7"></script>
 <script src="../assets/js/fbp-nav.js?v=16"></script>
 </head>
@@ -234,13 +235,13 @@ body:has(> #deck:not(.hidden)) > :is(.top, .fbp-subnav, .fbp-site-footer) { disp
 <div class="field"><label>Briefing finish (20 min after report)</label><input name="finish" type="time"></div><div class="field"><label>Arrival at aircraft (STD − 50 min)</label><input name="arrival" type="time"></div><div class="field"><label>Aircraft doors closed (STD − 5 min)</label><input name="doors" type="time"></div><div class="field"><label>Inbound pick-up time</label><input name="pickup" type="time"></div><div class="field"><label>Wake-up time (1 hour before pick-up)</label><input name="wakeUp" type="time"></div>
 </div></section>
 <section class="card"><h2>Customer Profile</h2><div class="fields"><div class="field wide"><label>Passenger Loads</label></div><div class="field" data-cabin-load="first"><label>First</label><input name="paxFirst" type="number" min="0" step="1" inputmode="numeric"></div><div class="field"><label>CW</label><input name="paxCW" type="number" min="0" step="1" inputmode="numeric"></div><div class="field"><label>WTP</label><input name="paxWTP" type="number" min="0" step="1" inputmode="numeric"></div><div class="field"><label>WT</label><input name="paxWT" type="number" min="0" step="1" inputmode="numeric"></div><div class="field wide cabin-breakdown-line"><label class="cabin-breakdown-title">Infants</label><div class="cabin-breakdown-inputs"><div class="cabin-count-field" data-breakdown-cabin="first"><label>First</label><input name="infantsFirst" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="cw"><label>CW</label><input name="infantsCW" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="wtp"><label>WTP</label><input name="infantsWTP" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="wt"><label>WT</label><input name="infantsWT" type="number" min="0" step="1" inputmode="numeric"></div></div></div><div class="field wide cabin-breakdown-line"><label class="cabin-breakdown-title option-check"><span>WCHC</span><input type="checkbox" name="showWCHC" data-wch-toggle aria-controls="wchcOptions"></label><div id="wchcOptions" class="cabin-breakdown-inputs hidden"><div class="cabin-count-field" data-breakdown-cabin="first"><label>First</label><input name="wchcFirst" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="cw"><label>CW</label><input name="wchcCW" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="wtp"><label>WTP</label><input name="wchcWTP" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="wt"><label>WT</label><input name="wchcWT" type="number" min="0" step="1" inputmode="numeric"></div></div></div><div class="field wide cabin-breakdown-line"><label class="cabin-breakdown-title option-check"><span>WCHR</span><input type="checkbox" name="showWCHR" data-wch-toggle aria-controls="wchrOptions"></label><div id="wchrOptions" class="cabin-breakdown-inputs hidden"><div class="cabin-count-field" data-breakdown-cabin="first"><label>First</label><input name="wchrFirst" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="cw"><label>CW</label><input name="wchrCW" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="wtp"><label>WTP</label><input name="wchrWTP" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="wt"><label>WT</label><input name="wchrWT" type="number" min="0" step="1" inputmode="numeric"></div></div></div><div class="field wide cabin-breakdown-line"><label class="cabin-breakdown-title option-check"><span>WCHS</span><input type="checkbox" name="showWCHS" data-wch-toggle aria-controls="wchsOptions"></label><div id="wchsOptions" class="cabin-breakdown-inputs hidden"><div class="cabin-count-field" data-breakdown-cabin="first"><label>First</label><input name="wchsFirst" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="cw"><label>CW</label><input name="wchsCW" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="wtp"><label>WTP</label><input name="wchsWTP" type="number" min="0" step="1" inputmode="numeric"></div><div class="cabin-count-field" data-breakdown-cabin="wt"><label>WT</label><input name="wchsWT" type="number" min="0" step="1" inputmode="numeric"></div></div></div><div class="field"><label>Allergies</label><textarea name="allergies" rows="2"></textarea></div><div class="field"><label>Other Pax Info</label><textarea name="otherPaxInfo" rows="2"></textarea></div><div class="field wide"><label>Staff</label><textarea name="staff" rows="2"></textarea></div></div></section><p id="buildError" class="build-error hidden" role="alert"></p><div class="actionrow"><p class="muted">Information is held in this browser tab for this briefing.</p><button class="button" type="submit">Create Long Haul briefing</button></div></form></main>
-<section id="deck" class="hidden" aria-label="Long Haul briefing"><div class="toolbar"><strong id="title">Pre-flight briefing</strong><span id="timer" class="timer" aria-label="Time until briefing finishes"></span><nav><button id="prev">Back</button><span class="count" id="count">1 / 11</span><button id="next">Next</button><button id="returnMap" class="hidden">Return to slide</button><button id="full">Full screen</button><button id="edit">Edit</button></nav></div><div class="quick"><button id="mapBtn">Flight route ↗</button></div><div class="viewport" id="viewport"></div><div id="mapScreen" class="map-screen hidden" aria-label="Illustrative flight route map"><div class="map-top"><div><small>FLIGHT DECK VIEW · ILLUSTRATIVE ROUTE</small><h2 id="mapRouteTitle">Flight route</h2></div><button id="mapBack">Return to briefing</button></div><div class="map-layout" role="region" aria-label="Route map and flight details" tabindex="0"><div class="map-canvas"><svg id="routeSvg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Flight route map"><image href="../assets/MyBriefingPresentation/world-land.svg" x="-1200" width="1200" height="600"/><image href="../assets/MyBriefingPresentation/world-land.svg" width="1200" height="600"/><image href="../assets/MyBriefingPresentation/world-land.svg" x="1200" width="1200" height="600"/><path id="routePath"/><g id="airportMarks"></g><g id="mapPlane" class="plane-mark" visibility="hidden" aria-hidden="true"><g id="mapPlaneIcon"><path d="M15 0c0 1-2 2-5 2H3L-4 12h-3l3-10h-7l-3 4h-2l2-6-2-6h2l3 4h7l-3-10h3L3-2h7c3 0 5 1 5 2Z"/></g><animateMotion id="planeMotion" begin="indefinite" dur="90s" repeatCount="indefinite" rotate="auto"><mpath href="#routePath"/></animateMotion></g></svg><div id="mapCaption" class="map-caption">Approximate route · airport coordinates: OurAirports · not live tracking</div></div><aside class="flight-panel" aria-label="Flight crew and details"><section class="flight-panel-group"><h3 class="section-label">FLIGHT CREW</h3><div class="crew-row"><span>Captain</span><b id="mapCaptain">—</b></div><div class="crew-row"><span>First Officer/s</span><b id="mapFirstOfficers">—</b></div><div class="crew-row"><span>SCCM Name</span><b id="mapSccm">—</b></div><div class="crew-row"><span>Acting SCCM</span><b id="mapAsccm">—</b></div></section><section class="flight-panel-group"><h3 class="section-label">FLIGHT DETAILS</h3><div class="crew-row"><span>Flight Time</span><b id="mapFlightTime">—</b></div><div class="crew-row"><span>Departure Gate Number</span><b id="mapGate">—</b></div><div class="crew-row"><span>Aircraft Doors Closed Time</span><b id="mapDoors">—</b></div><div class="crew-row"><span>Max FDP</span><b id="mapFdp">—</b></div><div class="crew-row"><span>Latest On-Chocks Time</span><b id="mapChocks">—</b></div></section></aside></div>
-  <section class="map-weather" aria-label="Airport forecast">
-    <div class="map-weather-ticker" id="mapWeatherTicker"></div>
+<section id="deck" class="hidden" aria-label="Long Haul briefing"><div class="toolbar"><strong id="title">Pre-flight briefing</strong><span id="timer" class="timer" aria-label="Time until briefing finishes"></span><nav><button id="prev">Back</button><span class="count" id="count">1 / 11</span><button id="next">Next</button><button id="returnMap" class="hidden">Return to slide</button><button id="full">Full screen</button><button id="edit">Edit</button></nav></div><div class="quick"><button id="mapBtn">Flight route ↗</button></div><div class="viewport" id="viewport"></div><div id="mapScreen" class="map-screen hidden" aria-label="Illustrative flight route map"><div class="map-layout" role="region" aria-label="Route map and flight details" tabindex="0"><div class="map-route-header"><div class="route-turbulence-controls" aria-label="Turbulence forecast controls"><label><input type="checkbox" id="turbulenceToggle" checked> Forecast turbulence</label><label>Altitude <select id="turbulenceAltitude"><option value="240">FL240</option><option value="270">FL270</option><option value="300">FL300</option><option value="340" selected>FL340</option><option value="390">FL390</option></select></label><label>Forecast <select id="turbulenceForecast"><option value="latest">Latest</option><option value="departure" selected>Departure time</option></select></label><a href="https://aviationweather.gov/wafs/" target="_blank" rel="noopener noreferrer">NOAA WAFS &amp; legend ↗</a><p id="turbulenceStatus" class="route-turbulence-note" role="status" aria-live="polite">Turbulence forecast ready</p><p class="route-turbulence-note">Sampled levels within FL200–FL400 · Coverage to 75.9°N/S · Approximate route, not an operational weather briefing</p></div><div class="map-route-heading"><h2 id="mapRouteTitle">Flight route</h2></div></div><div class="map-canvas"><svg id="routeSvg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Flight route map"><image href="../assets/MyBriefingPresentation/world-land.svg" x="-1200" width="1200" height="600"/><image href="../assets/MyBriefingPresentation/world-land.svg" width="1200" height="600"/><image href="../assets/MyBriefingPresentation/world-land.svg" x="1200" width="1200" height="600"/><g id="routeTurbulence" aria-hidden="true"></g><path id="routePath"/><g id="airportMarks"></g><g id="mapPlane" class="plane-mark" visibility="hidden" aria-hidden="true"><g id="mapPlaneIcon"><path d="M15 0c0 1-2 2-5 2H3L-4 12h-3l3-10h-7l-3 4h-2l2-6-2-6h2l3 4h7l-3-10h3L3-2h7c3 0 5 1 5 2Z"/></g><animateMotion id="planeMotion" begin="indefinite" dur="90s" repeatCount="indefinite" rotate="auto"><mpath href="#routePath"/></animateMotion></g></svg><div id="mapCaption" class="map-caption">Approximate route · airport coordinates: OurAirports · not live tracking</div></div><div class="map-sidebar">  <section class="map-weather" aria-label="Airport forecast">
+    <div class="map-weather-ticker" id="mapWeatherTicker"></div><button id="mapBack" type="button">Return to briefing</button>
     <p class="map-weather-source">Forecast · <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation" target="_blank" rel="noopener noreferrer">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · Rounded °C</p>
-  </section>
+  </section><aside class="flight-panel" aria-label="Flight crew and details"><section class="flight-panel-group"><h3 class="section-label">FLIGHT CREW</h3><div class="crew-row"><span>Captain</span><b id="mapCaptain">—</b></div><div class="crew-row"><span>First Officer/s</span><b id="mapFirstOfficers">—</b></div><div class="crew-row"><span>Senior Crew Member SCCM</span><b id="mapSccm">—</b></div><div class="crew-row"><span>Acting SCCM</span><b id="mapAsccm">—</b></div></section><section class="flight-panel-group"><h3 class="section-label">FLIGHT DETAILS</h3><div class="crew-row"><span>Flight Time</span><b id="mapFlightTime">—</b></div><div class="crew-row"><span>Departure Gate Number</span><b id="mapGate">—</b></div><div class="crew-row"><span>Aircraft Doors Closed Time</span><b id="mapDoors">—</b></div><div class="crew-row"><span>Max FDP</span><b id="mapFdp">—</b></div><div class="crew-row"><span>Latest On-Chocks Time</span><b id="mapChocks">—</b></div><div class="crew-row"><span>Inbound Pick Up Time</span><b id="mapPickup">—</b></div><div id="mapWhatsAppQr"></div></section></aside></div></div>
+
 </div></section><script>
-</script><script src="../data/ba-inflight-rest.js"></script><script src="../assets/js/vendor/qrcode-generator-2.0.4.js"></script><script src="../data/sccm-expectations.js?v=2"></script><script src="../data/aircraft.js"></script><script src="../data/aircraft-diagrams.js"></script><script src="../data/aircraft-registrations.js"></script><script src="../assets/js/MyBriefing/airport-weather.js"></script><script>const form=document.querySelector('#form');let data={},pos=0,returnSlide=0,timerId;const $=(s)=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const v=k=>data[k]||'';const conciseMinimumRest=value=>{const raw=String(value||'').trim();if(!raw||/^(?:NIL|NA)$/i.test(raw)||/no legal.*rest required/i.test(raw))return 'NA';const match=raw.match(/\d{2}h\d{2}m/i);return match?match[0]:'NA'};const conciseHccRest=value=>{const raw=String(value||'').trim();if(!raw)return 'NA';if(/^\d{2}h\d{2}m(?:\s*·\s*\d{2}h\d{2}m)*$/i.test(raw))return raw;const durations=[...raw.matchAll(/(\d{2}h\d{2}m)(?=\s+(?:HCC agreement bunk rest|refreshment break required))/gi)].map(match=>match[1]);return [...new Set(durations)].join(' · ')||'NA'};const dateText=s=>{if(!s)return '';let d=new Date(s+'T12:00:00');return new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'long',year:'numeric'}).format(d)};
+</script><script src="../data/ba-inflight-rest.js"></script><script src="../assets/js/vendor/qrcode-generator-2.0.4.js"></script><script src="../data/sccm-expectations.js?v=2"></script><script src="../data/aircraft.js"></script><script src="../data/aircraft-diagrams.js"></script><script src="../data/aircraft-registrations.js"></script><script src="../assets/js/MyBriefing/airport-weather.js"></script><script src="../assets/js/MyBriefing/route-turbulence.js"></script><script>const form=document.querySelector('#form');let data={},pos=0,returnSlide=0,timerId;const $=(s)=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const v=k=>data[k]||'';const conciseMinimumRest=value=>{const raw=String(value||'').trim();if(!raw||/^(?:NIL|NA)$/i.test(raw)||/no legal.*rest required/i.test(raw))return 'NA';const match=raw.match(/\d{2}h\d{2}m/i);return match?match[0]:'NA'};const conciseHccRest=value=>{const raw=String(value||'').trim();if(!raw)return 'NA';if(/^\d{2}h\d{2}m(?:\s*·\s*\d{2}h\d{2}m)*$/i.test(raw))return raw;const durations=[...raw.matchAll(/(\d{2}h\d{2}m)(?=\s+(?:HCC agreement bunk rest|refreshment break required))/gi)].map(match=>match[1]);return [...new Set(durations)].join(' · ')||'NA'};const dateText=s=>{if(!s)return '';let d=new Date(s+'T12:00:00');return new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'long',year:'numeric'}).format(d)};
 const EXPECTATION_PROFILES=window.FBP_SCCM_EXPECTATION_PROFILES||{};
 let activeBriefingProfile = null;
 const forecastTimeInputValue = value => typeof value === "string" ? value.slice(0, 16) : "";
@@ -298,7 +299,7 @@ openBriefing=function(profileCode=''){
 };$('#gateForm').addEventListener('submit',e=>{e.preventDefault();const code=$('#code').value.trim();if(!/^[0-9]{4}$/.test(code)){$('#error').textContent='Enter a four-digit code.';return}$('#error').textContent='';openBriefing(code)});
 $('#genericBriefing').addEventListener('click',()=>{$('#code').value='';$('#error').textContent='';openBriefing('')});
 function securityCheckForAirport(code){const c=String(code||'').toUpperCase().trim();if(['ABV','GCI','JER','LOS','TLV'].includes(c))return 'Enhanced Cabin Security Check';const eu=['AAL','AES','AGP','ALC','AMS','ARN','ATH','BCN','BER','BGO','BGY','BIA','BIO','BLL','BLQ','BOD','BRI','BRU','BSL','BUD','CAG','CDG','CFU','CGN','CHQ','CPH','CTA','DBV','DUB','DUS','EAS','EFL','EGC','FAO','FCO','FLR','FRA','FSC','FUE','GDN','GOT','GRZ','GVA','HAM','HEL','HER','IBZ','INN','JMK','JSI','JTR','KEF','KGS','KRK','LCA','LIN','LIS','LJU','LPA','LUX','LYS','MAD','MAH','MRS','MUC','MXP','NCE','NAP','OSL','OPO','PMI','PRG','RHO','RIX','SOF','SPU','STR','TFS','TLS','VCE','VIE','VNO','WAW','ZRH'];if(eu.includes(c))return 'Cabin Security Check Not Required';return 'Standard Cabin Security Check'}
-function coverWhatsAppQr() {
+function coverWhatsAppQr(className = 'cover-qr') {
   const inviteUrl = activeBriefingProfile?.whatsappUrl;
   if (typeof inviteUrl !== 'string' || !inviteUrl.trim() || typeof window.qrcode !== 'function') return '';
 
@@ -306,7 +307,7 @@ function coverWhatsAppQr() {
     const qr = window.qrcode(0, 'M');
     qr.addData(inviteUrl.trim());
     qr.make();
-    return `<div class="cover-qr"><img src="${qr.createDataURL(6)}" alt="Crew WhatsApp group QR code"><span>Join the crew WhatsApp group</span></div>`;
+    return `<div class="${esc(className)}"><img src="${qr.createDataURL(6)}" alt="Crew WhatsApp group QR code"><span>Join the crew WhatsApp group</span></div>`;
   } catch {
     console.warn('The WhatsApp QR code could not be generated for this briefing profile.');
     return '';
@@ -429,7 +430,7 @@ function fitRouteMap(){
   const minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);
   const canvas=svg.parentElement;
   const aspect=canvas.clientWidth/Math.max(1,canvas.clientHeight);
-  let width=Math.max(90,(maxX-minX)*1.26),height=Math.max(65,(maxY-minY)*1.5);
+  let width=Math.max(108,(maxX-minX)*1.48),height=Math.max(78,(maxY-minY)*1.76);
   if(width/height<aspect) width=height*aspect;
   else height=width/aspect;
   svg.setAttribute('viewBox',`${(minX+maxX-width)/2} ${(minY+maxY-height)/2} ${width} ${height}`);
@@ -452,6 +453,42 @@ function fitRouteMap(){
 }
 window.addEventListener('resize',()=>{if(!$('#mapScreen').classList.contains('hidden'))fitRouteMap()});
 
+function fitMapWhatsAppQr() {
+  const screen = $('#mapScreen');
+  const slot = $('#mapWhatsAppQr');
+  const card = slot.querySelector('.map-whatsapp-qr');
+  if (!card || screen.classList.contains('hidden')) return;
+  const sidebar = screen.querySelector('.map-sidebar');
+  const panel = slot.closest('.flight-panel');
+  const width = slot.clientWidth;
+  if (!width) return;
+  // On stacked phone layouts the sidebar scrolls below the map rather than
+  // having a fixed height, so avoid deriving its size from its own content.
+  if (window.matchMedia('(max-width: 560px)').matches) {
+    card.style.width = Math.min(width, 180) + 'px';
+    return;
+  }
+  const bottom = sidebar.getBoundingClientRect().top + sidebar.clientHeight;
+  const available = bottom - slot.getBoundingClientRect().top - parseFloat(getComputedStyle(panel).paddingBottom || 0);
+  const style = getComputedStyle(card);
+  const label = card.querySelector('span');
+  const overhead = parseFloat(style.marginTop || 0) + parseFloat(style.paddingTop || 0) +
+    parseFloat(style.paddingBottom || 0) + (label?.getBoundingClientRect().height || 0) + 5;
+  // A small minimum preserves scanability; the sidebar can scroll on very short screens.
+  const size = Math.min(width, Math.max(96, Math.floor(available - overhead + 16)));
+  if (card.style.width !== size + 'px') card.style.width = size + 'px';
+}
+let mapQrFrame = 0;
+function scheduleMapQr() {
+  cancelAnimationFrame(mapQrFrame);
+  mapQrFrame = requestAnimationFrame(fitMapWhatsAppQr);
+}
+window.addEventListener('resize', scheduleMapQr);
+if (typeof ResizeObserver === 'function') {
+  const qrObserver = new ResizeObserver(scheduleMapQr);
+  for (const element of document.querySelectorAll('#mapScreen .map-sidebar, #mapScreen .map-weather, #mapScreen .flight-panel')) qrObserver.observe(element);
+}
+
 function openMap() {
   returnSlide = pos;
   const routeCodes = v('route').toUpperCase().split(/[–—-]/).map(part => part.trim().match(/[A-Z]{3}/)?.[0] || '');
@@ -469,6 +506,8 @@ function openMap() {
   $('#mapDoors').textContent = v('doors') || 'Not entered';
   $('#mapFdp').textContent = v('maxFdp') || 'Not entered';
   $('#mapChocks').textContent = v('chocks') || 'Not entered';
+  $('#mapPickup').textContent = v('pickup') ? v('pickup') + ' local' : 'Not entered';
+  $('#mapWhatsAppQr').innerHTML = coverWhatsAppQr('map-whatsapp-qr');
 
   const screen = $('#mapScreen');
   const path = $('#routePath');
@@ -484,6 +523,8 @@ function openMap() {
     : 'Approximate route · airport coordinates: OurAirports · not live tracking';
   screen.classList.remove('hidden');
   fitRouteMap();
+  scheduleMapQr();
+  FBP.renderRouteTurbulence?.({departureTime: v('weatherDepartureUtc')});
   FBP.renderAirportWeather?.(
     { code: origin, airport: departure, time: v('weatherDepartureUtc') },
     { code: dest, airport: arrival, time: v('weatherArrivalUtc') }
