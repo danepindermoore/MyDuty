@@ -1,6 +1,6 @@
 /*
 =========================================================
-Flight Briefing Pack
+MyDuty
 Shared Page Shell
 Version: 2.0.0
 =========================================================
@@ -21,7 +21,7 @@ Responsibilities
     "use strict";
 
     /**
-     * Creates the Flight Briefing Pack page shell.
+     * Creates the MyDuty page shell.
      *
      * @param {Object} options
      * @returns {HTMLElement}
@@ -41,9 +41,12 @@ Responsibilities
 
             feedbackEmail = "u155573@ba.com",
 
-            feedbackSubject = "Flight Briefing Pack Feedback"
+            feedbackSubject = "MyDuty Feedback"
 
         } = options;
+
+        const label = feedbackText.trim();
+        const pageLabel = label.match(/^(.+?)\s+Feedback$/)?.[1];
 
         const hero = document.createElement("section");
 
@@ -91,7 +94,7 @@ Responsibilities
             class="fbp-button fbp-feedback-button"
             href="mailto:${feedbackEmail}?subject=${encodeURIComponent(feedbackSubject)}">
 
-            <span class="feedback-label"><span>${feedbackText.split(/\s+/)[0]}</span><span>${feedbackText.split(/\s+/).slice(1).join(" ")}</span></span><span class="feedback-arrow" aria-hidden="true">↗</span>
+            <span class="feedback-label"><span>${pageLabel ?? ""}</span><span>${pageLabel ? "Feedback" : label}</span></span><span class="feedback-arrow" aria-hidden="true">↗</span>
 
         </a>
 

@@ -1,17 +1,47 @@
+@font-face {
+  font-family: "Mylius Modern";
+  src: url("../brand/MyliusModern-ExtLig.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mylius Modern";
+  src: url("../brand/MyliusModern-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mylius Modern";
+  src: url("../brand/MyliusModern-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mylius Modern";
+  src: url("../brand/MyliusModern-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
+  --brand-font: "Mylius Modern", "Segoe UI", Arial, sans-serif;
   --brand-navy: #071b3d;
   --brand-blue: #155b91;
   --brand-sky: #75b8df;
   --brand-red: #c8102e;
-  --brand-white: #f7f9fc;
-  --bg-1: #050d1b;
-  --bg-2: #071b3d;
-  --bg-3: #0a2448;
+  --brand-white: #fff;
   --surface: rgba(15,39,69,0.82);
   --surface-2: rgba(255,255,255,0.045);
   --surface-hover: rgba(255,255,255,0.085);
   --border: rgba(190,210,232,0.17);
-  --text: #f5f7fa;
+  --text: var(--brand-white);
   --muted: #b7c5d5;
   --accent: #216da5;
   --accent-2: #c8102e;
@@ -32,14 +62,18 @@
 
 body.fbp-theme {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-family: var(--brand-font);
   color: var(--text);
-  background:
-    radial-gradient(ellipse at 8% 0%, rgba(21,91,145,0.24), transparent 34%),
-    radial-gradient(ellipse at 100% 20%, rgba(200,16,46,0.075), transparent 26%),
-    linear-gradient(155deg, var(--bg-1) 0%, var(--bg-2) 52%, var(--bg-3) 100%);
+  background: var(--brand-navy);
   min-height: 100vh;
   overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
 }
 
 .fbp-shell,
@@ -251,6 +285,22 @@ body.fbp-theme {
   border: 1px solid rgba(117,184,223,0.24);
 }
 
+/* The homepage icons and navigation links share their tool colours. */
+[data-tool="home"] { --tool-background: linear-gradient(118deg, rgba(7,27,61,.98) 0%, rgba(10,44,81,.94) 64%, rgba(18,69,108,.92) 100%); }
+[data-tool="myAircraft"],
+[data-tool="myExams"] { --tool-background: linear-gradient(145deg, #216da5, #0d3f70); }
+[data-tool="myBriefing"] { --tool-background: linear-gradient(145deg, #c8102e, #86102b); }
+[data-tool="myAsby"] { --tool-background: linear-gradient(145deg, #278778, #125b59); }
+[data-tool="documents"] {
+  --tool-background: #8f826c;
+  --tool-text-color: #021b41;
+}
+[data-tool="importantDates"] {
+  --tool-background: #fbbf24;
+  --tool-text-color: #021b41;
+}
+[data-tool="myRoster"] { --tool-background: linear-gradient(145deg, #398bb9, #155b91); }
+
 .fbp-subnav {
   display: flex;
   gap: 10px;
@@ -266,26 +316,41 @@ body.fbp-theme {
   padding: 10px 14px;
   border-radius: 999px;
   border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--text);
+  background: var(--tool-background, var(--surface));
+  color: var(--tool-text-color, var(--text));
   text-decoration: none;
   font-weight: 700;
   font-size: 0.92rem;
-  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease, filter 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .fbp-subnav a:hover {
   transform: translateY(-2px);
-  background: var(--surface-hover);
+  filter: brightness(1.1);
   border-color: rgba(117,184,223,0.4);
   box-shadow: 0 14px 30px rgba(0,0,0,0.14);
 }
 
 .fbp-subnav a.active {
-  background: linear-gradient(135deg, var(--accent), var(--brand-blue));
-  color: #fff;
-  border-color: transparent;
+  border-color: var(--brand-white);
   box-shadow: 0 12px 28px rgba(11,58,98,0.3);
+}
+
+.fbp-site-footer {
+  width: min(calc(100% - 32px), 1140px);
+  margin: auto auto 0;
+  padding: 16px 0 max(24px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+body:has(> .fbp-site-footer) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 @media (max-width: 980px) {
@@ -452,4 +517,29 @@ body.fbp-theme :focus-visible {
 body.fbp-theme .fbp-feedback-button{min-height:52px;border-radius:999px;padding:8px 16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.28);color:var(--text);font-weight:700;gap:8px}
 body.fbp-theme .fbp-feedback-button:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.42);box-shadow:0 12px 28px rgba(0,0,0,.18)}
 .fbp-feedback-button .feedback-label{display:flex;flex-direction:column;align-items:center;line-height:1.05}
-.fbp-feedback-button .feedback-arrow{color:#ef657b;font-size:1.1em;line-height:1}
+.fbp-feedback-button .feedback-arrow {
+  color: #ef657b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 1.1em;
+  line-height: 1;
+}
+
+@media(max-width:560px){
+  body.fbp-theme .fbp-feedback-button{width:72px;height:68px;min-height:68px;padding:5px 6px;display:inline-flex;flex-direction:column-reverse;justify-content:center;gap:3px;border-radius:12px;background:rgba(255,255,255,.035);border-color:rgba(255,255,255,.18);font-size:.66rem;line-height:1}
+  .fbp-feedback-button .feedback-label span:first-child{display:none}
+  .fbp-feedback-button .feedback-label span:last-child{display:block}
+  .fbp-feedback-button .feedback-arrow{font-size:1.15rem}
+}
+
+@media(max-width:560px){
+  .fbp-hero .fbp-topbar{display:block;position:relative;min-height:68px;padding-right:88px}
+  .fbp-hero .fbp-page-heading{width:100%;min-width:0}
+  .fbp-hero .fbp-toolbar{position:absolute;top:0;right:0;width:72px;align-self:auto}
+}
+
+.fbp-loading-overlay{position:fixed;inset:0;z-index:30000;display:grid;place-items:center;padding:24px;background:rgba(5,13,27,.82);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);color:#f7f9fc}
+.fbp-loading-overlay[hidden]{display:none}
+.fbp-loading-content{display:flex;flex-direction:column;align-items:center;gap:16px;font-size:1.05rem;font-weight:750;letter-spacing:.01em;text-align:center}
+.fbp-loading-plane{width:68px;height:68px;color:#fff;filter:drop-shadow(0 5px 16px rgba(117,184,223,.3));animation:fbp-loading-spin 1.25s linear infinite}
+@keyframes fbp-loading-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.fbp-loading-plane{animation-duration:3.5s}}

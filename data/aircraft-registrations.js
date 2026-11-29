@@ -2,7 +2,7 @@
 globalThis.AIRCRAFT_REGISTRATION_SOURCE = Object.freeze({
   file: "British Airways Fleet.xlsx",
   asOf: "2026-09",
-  registrationCount: 251
+  registrationCount: 253
 });
 
 globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
@@ -11,6 +11,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -25,10 +26,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -49,6 +46,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -63,10 +61,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -87,6 +81,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -101,10 +96,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -125,6 +116,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -139,10 +131,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -163,6 +151,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -177,10 +166,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -201,6 +186,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -215,10 +201,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -239,6 +221,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -253,10 +236,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -277,6 +256,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -291,10 +271,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -315,6 +291,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -329,10 +306,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -353,6 +326,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -367,10 +341,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -391,6 +361,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38A",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -405,10 +376,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "M5L"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "M2L, UD AFT Galley"
       },
       {
         "code": "FE",
@@ -429,6 +396,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "38T",
+    "shortName": "A380",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Bespoke",
     "sepEquipment": [],
@@ -441,6 +409,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -455,10 +424,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -478,6 +443,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -492,10 +458,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -515,6 +477,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -529,10 +492,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -552,6 +511,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -566,10 +526,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -589,6 +545,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -603,10 +560,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -626,6 +579,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -640,10 +594,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -663,6 +613,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -677,10 +628,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -700,6 +647,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -714,10 +662,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -737,6 +681,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -751,10 +696,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -774,6 +715,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -788,10 +730,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -811,6 +749,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -825,10 +764,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -848,6 +783,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -862,10 +798,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -885,6 +817,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -899,10 +832,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -922,6 +851,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -936,10 +866,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -959,6 +885,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -973,10 +900,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -996,6 +919,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1010,10 +934,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -1033,6 +953,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1047,10 +968,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -1070,6 +987,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "351",
+    "shortName": "A350",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1084,10 +1002,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "AFT Galley"
       },
       {
         "code": "FE",
@@ -1107,6 +1021,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1121,10 +1036,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1144,6 +1055,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1158,10 +1070,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1181,6 +1089,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1195,10 +1104,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1218,6 +1123,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1232,10 +1138,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1255,6 +1157,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "None",
     "livery": "Standard",
     "sepEquipment": [
@@ -1269,10 +1172,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1292,6 +1191,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1306,10 +1206,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1329,6 +1225,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1343,10 +1240,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1366,6 +1259,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1380,10 +1274,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1403,6 +1293,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1417,10 +1308,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1440,6 +1327,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1454,10 +1342,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1477,6 +1361,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1491,10 +1376,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1514,6 +1395,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78E",
+    "shortName": "B787-8",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -1528,10 +1410,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1551,6 +1429,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78N",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -1565,10 +1444,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1589,6 +1464,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78N",
+    "shortName": "B787-9",
     "wifiType": "None",
     "livery": "Standard",
     "sepEquipment": [
@@ -1603,10 +1479,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1627,6 +1499,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78N",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -1641,10 +1514,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1665,6 +1534,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78N",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -1679,10 +1549,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1703,6 +1569,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78N",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -1717,10 +1584,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1741,6 +1604,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78N",
+    "shortName": "B787-9",
     "wifiType": "None",
     "livery": "Standard",
     "sepEquipment": [
@@ -1755,10 +1619,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1779,6 +1639,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "78N",
+    "shortName": "B787-9",
     "wifiType": "None",
     "livery": "Standard",
     "sepEquipment": [
@@ -1793,10 +1654,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1817,6 +1674,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -1831,10 +1689,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1855,6 +1709,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -1869,10 +1724,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1893,6 +1744,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -1907,10 +1759,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1931,6 +1779,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "None",
     "livery": "Standard",
     "sepEquipment": [
@@ -1945,10 +1794,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -1969,6 +1814,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -1983,10 +1829,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2007,6 +1849,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2021,10 +1864,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2045,6 +1884,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2059,10 +1899,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2083,6 +1919,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2097,10 +1934,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2121,6 +1954,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2135,10 +1969,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2159,6 +1989,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2173,10 +2004,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2197,6 +2024,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "789",
+    "shortName": "B787-9",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2211,10 +2039,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2235,6 +2059,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2249,10 +2074,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2273,6 +2094,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2287,10 +2109,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2311,6 +2129,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2325,10 +2144,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2349,6 +2164,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2363,10 +2179,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2387,6 +2199,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2401,10 +2214,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2425,6 +2234,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2439,10 +2249,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2463,6 +2269,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2477,10 +2284,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2501,6 +2304,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2515,10 +2319,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2539,6 +2339,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2553,10 +2354,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2577,6 +2374,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2591,10 +2389,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2615,6 +2409,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2629,10 +2424,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2653,6 +2444,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "781",
+    "shortName": "B787-10",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2667,10 +2459,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "D2R"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "D2L"
       },
       {
         "code": "FE",
@@ -2686,11 +2474,82 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "firstProduct": "First",
     "clubWorldProduct": "Club Suite"
   },
+  "ZBXA": {
+    "registration": "ZBXA",
+    "haul": "longhaul",
+    "baseSection": "Main fleet",
+    "airfile": "78Z",
+    "shortName": "B787-10",
+    "wifiType": "None",
+    "livery": "Standard",
+    "sepEquipment": [
+      {
+        "code": "AED",
+        "location": "D2R"
+      },
+      {
+        "code": "M5",
+        "location": "D2R"
+      },
+      {
+        "code": "RES",
+        "location": "D2R"
+      },
+      {
+        "code": "FE",
+        "location": "All RHDs"
+      },
+      {
+        "code": "WEX",
+        "location": "D1L, D4L"
+      }
+    ],
+    "baAorUrl": "https://baplc.sharepoint.com/sites/IFCE_Docs/Shared%20Documents/One%20Portal/Safety/QR%20Codes/B787%2078Z.pdf",
+    "baDeliveryStandardsUrl": "https://danepindermoore.github.io/flightbriefingpack/Service%20Documents/Dual_Aisle/78Z.pdf",
+    "firstProduct": "First",
+    "clubWorldProduct": "Club Suite"
+  },
+  "ZBXB": {
+    "registration": "ZBXB",
+    "haul": "longhaul",
+    "baseSection": "Main fleet",
+    "airfile": "78Z",
+    "shortName": "B787-10",
+    "wifiType": "None",
+    "livery": "Standard",
+    "sepEquipment": [
+      {
+        "code": "AED",
+        "location": "D2R"
+      },
+      {
+        "code": "M5",
+        "location": "D2R"
+      },
+      {
+        "code": "RES",
+        "location": "D2R"
+      },
+      {
+        "code": "FE",
+        "location": "All RHDs"
+      },
+      {
+        "code": "WEX",
+        "location": "D1L, D4L"
+      }
+    ],
+    "baAorUrl": "https://baplc.sharepoint.com/sites/IFCE_Docs/Shared%20Documents/One%20Portal/Safety/QR%20Codes/B787%2078Z.pdf",
+    "baDeliveryStandardsUrl": "https://danepindermoore.github.io/flightbriefingpack/Service%20Documents/Dual_Aisle/78Z.pdf",
+    "firstProduct": "First",
+    "clubWorldProduct": "Club Suite"
+  },
   "RAES": {
     "registration": "RAES",
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2704,10 +2563,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -2729,6 +2584,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2742,10 +2598,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -2767,6 +2619,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2780,10 +2633,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -2805,6 +2654,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2818,10 +2668,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -2843,6 +2689,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2856,10 +2703,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -2881,6 +2724,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2894,10 +2738,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -2919,6 +2759,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2932,10 +2773,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -2957,6 +2794,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -2970,10 +2808,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -2995,6 +2829,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3008,10 +2843,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3033,6 +2864,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3046,10 +2878,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3071,6 +2899,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3084,10 +2913,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3109,6 +2934,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3122,10 +2948,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3147,6 +2969,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3160,10 +2983,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3185,6 +3004,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3198,10 +3018,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3223,6 +3039,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3236,10 +3053,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3261,6 +3074,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3274,10 +3088,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3299,6 +3109,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3312,10 +3123,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3337,6 +3144,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77M",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3350,10 +3158,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3375,6 +3179,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3388,10 +3193,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3412,6 +3213,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3425,10 +3227,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3449,6 +3247,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3462,10 +3261,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3486,6 +3281,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3499,10 +3295,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3523,6 +3315,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3536,10 +3329,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3560,6 +3349,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3573,10 +3363,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3597,6 +3383,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3610,10 +3397,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3634,6 +3417,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3647,10 +3431,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3671,6 +3451,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3684,10 +3465,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3708,6 +3485,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "OneWorld",
     "sepEquipment": [
@@ -3721,10 +3499,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3745,6 +3519,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -3758,10 +3533,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3782,6 +3553,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "OneWorld",
     "sepEquipment": [
@@ -3795,10 +3567,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3819,6 +3587,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77L",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "OneWorld",
     "sepEquipment": [
@@ -3832,10 +3601,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3856,6 +3621,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -3869,10 +3635,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3894,7 +3656,8 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
-    "wifiType": "BA-WiFi (Free Messaging)",
+    "shortName": "B777-300",
+    "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
       {
@@ -3907,10 +3670,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3932,6 +3691,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -3945,10 +3705,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -3970,7 +3726,8 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
-    "wifiType": "BA-WiFi (Free Messaging)",
+    "shortName": "B777-300",
+    "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
       {
@@ -3983,10 +3740,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4008,6 +3761,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -4021,10 +3775,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4046,6 +3796,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -4059,10 +3810,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4084,6 +3831,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -4097,10 +3845,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4122,6 +3866,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4135,10 +3880,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4160,7 +3901,8 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
-    "wifiType": "BA-WiFi (Free Messaging)",
+    "shortName": "B777-300",
+    "wifiType": "Starlink",
     "livery": "Bespoke",
     "sepEquipment": [
       {
@@ -4173,10 +3915,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4198,7 +3936,8 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
-    "wifiType": "BA-WiFi (Free Messaging)",
+    "shortName": "B777-300",
+    "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
       {
@@ -4211,10 +3950,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4236,6 +3971,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4249,10 +3985,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4274,6 +4006,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4287,10 +4020,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4312,6 +4041,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
@@ -4325,10 +4055,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4350,7 +4076,8 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
-    "wifiType": "BA-WiFi (Free Messaging)",
+    "shortName": "B777-300",
+    "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
       {
@@ -4363,10 +4090,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4388,6 +4111,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4401,10 +4125,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4426,6 +4146,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "Main fleet",
     "airfile": "77H",
+    "shortName": "B777-300",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4439,10 +4160,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4464,6 +4181,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77T",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4477,10 +4195,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4501,6 +4215,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77T",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4514,10 +4229,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4538,6 +4249,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77T",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4551,10 +4263,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4575,6 +4283,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77T",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4588,10 +4297,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4612,6 +4317,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77T",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4625,10 +4331,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4649,6 +4351,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77T",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4662,10 +4365,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4686,6 +4385,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77S",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4699,10 +4399,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4723,6 +4419,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77S",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4736,10 +4433,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4760,6 +4453,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77S",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4773,10 +4467,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4797,6 +4487,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77S",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4810,10 +4501,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4834,6 +4521,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77S",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4847,10 +4535,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4871,6 +4555,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "longhaul",
     "baseSection": "LGW Based",
     "airfile": "77S",
+    "shortName": "B777-200",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "sepEquipment": [
@@ -4884,10 +4569,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       },
       {
         "code": "RES",
-        "location": "D1L"
-      },
-      {
-        "code": "RESTRAINT",
         "location": "D1L"
       },
       {
@@ -4908,6 +4589,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -4924,10 +4606,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -4946,6 +4624,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -4962,10 +4641,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -4984,6 +4659,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5000,10 +4676,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5022,6 +4694,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5038,10 +4711,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5060,6 +4729,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5076,10 +4746,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5098,6 +4764,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5114,10 +4781,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5136,6 +4799,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5152,10 +4816,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5174,6 +4834,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5190,10 +4851,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5212,6 +4869,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5228,10 +4886,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5250,6 +4904,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5266,10 +4921,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5288,6 +4939,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5295,7 +4947,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
@@ -5304,10 +4956,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5326,6 +4974,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5333,7 +4982,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
@@ -5342,10 +4991,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5364,6 +5009,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5371,7 +5017,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
@@ -5380,10 +5026,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
       },
       {
         "code": "FE",
@@ -5402,6 +5044,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5418,10 +5061,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 212"
       },
       {
         "code": "FE",
@@ -5440,6 +5079,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5456,10 +5096,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 212"
       },
       {
         "code": "FE",
@@ -5478,6 +5114,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5494,10 +5131,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 212"
       },
       {
         "code": "FE",
@@ -5516,6 +5149,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5532,10 +5166,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 212"
       },
       {
         "code": "FE",
@@ -5554,6 +5184,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5570,10 +5201,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 212"
       },
       {
         "code": "FE",
@@ -5592,6 +5219,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -5608,10 +5236,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "Stowage 304"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 212"
       },
       {
         "code": "FE",
@@ -5630,6 +5254,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32Y",
+    "shortName": "A321",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -5648,10 +5273,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
         "location": "Stowage 304"
       },
       {
-        "code": "RESTRAINT",
-        "location": "Stowage 212"
-      },
-      {
         "code": "FE",
         "location": "All Crew Seats except D4L"
       },
@@ -5668,6 +5289,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5675,19 +5297,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -5706,6 +5324,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5713,19 +5332,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -5744,6 +5359,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5751,19 +5367,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -5782,6 +5394,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5789,19 +5402,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -5820,6 +5429,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5827,19 +5437,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -5858,6 +5464,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5865,19 +5472,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -5896,6 +5499,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5903,19 +5507,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -5934,6 +5534,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5941,19 +5542,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -5972,6 +5569,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -5979,19 +5577,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6010,6 +5604,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6017,19 +5612,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6048,6 +5639,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6055,19 +5647,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6086,6 +5674,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6093,19 +5682,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6124,6 +5709,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6131,19 +5717,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6162,6 +5744,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6169,19 +5752,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6200,6 +5779,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6207,19 +5787,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6238,6 +5814,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6245,19 +5822,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6276,6 +5849,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Bespoke",
     "newShorthaulSeat": false,
@@ -6283,19 +5857,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6314,6 +5884,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6321,19 +5892,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6352,6 +5919,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6359,19 +5927,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6390,6 +5954,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6397,19 +5962,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6428,6 +5989,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6435,19 +5997,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6466,6 +6024,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6473,19 +6032,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6504,6 +6059,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6511,19 +6067,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6542,6 +6094,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6549,19 +6102,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6580,6 +6129,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6587,19 +6137,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6618,6 +6164,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6625,19 +6172,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6656,6 +6199,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6663,19 +6207,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6694,6 +6234,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6701,19 +6242,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6732,6 +6269,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6739,19 +6277,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6770,6 +6304,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6777,19 +6312,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6808,6 +6339,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6815,19 +6347,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6846,6 +6374,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6853,19 +6382,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6884,6 +6409,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6891,19 +6417,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6922,6 +6444,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6929,19 +6452,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6960,6 +6479,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -6967,19 +6487,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -6998,6 +6514,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32R",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7005,19 +6522,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7036,6 +6549,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32H",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7043,19 +6557,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7074,6 +6584,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32H",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "OneWorld",
     "newShorthaulSeat": false,
@@ -7081,19 +6592,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7112,6 +6619,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32H",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "OneWorld",
     "newShorthaulSeat": false,
@@ -7119,19 +6627,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7150,6 +6654,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32H",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7157,19 +6662,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7188,6 +6689,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32H",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7195,19 +6697,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7226,6 +6724,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32H",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7233,19 +6732,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7264,6 +6759,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32H",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7271,19 +6767,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Galley Cupboard"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7302,6 +6794,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Bespoke",
     "newShorthaulSeat": false,
@@ -7309,19 +6802,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7340,6 +6829,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7347,19 +6837,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7378,6 +6864,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7385,19 +6872,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7416,6 +6899,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7423,19 +6907,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7454,6 +6934,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7461,19 +6942,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7492,6 +6969,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7499,19 +6977,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7530,6 +7004,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -7537,19 +7012,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7568,6 +7039,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -7575,19 +7047,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7606,6 +7074,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -7613,19 +7082,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7644,6 +7109,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -7651,19 +7117,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7682,6 +7144,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7689,19 +7152,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7720,6 +7179,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7727,19 +7187,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
@@ -7758,6 +7214,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7765,19 +7222,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -7796,6 +7249,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7803,19 +7257,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -7834,6 +7284,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7841,19 +7292,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -7872,6 +7319,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7879,19 +7327,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -7910,6 +7354,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7917,19 +7362,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -7948,6 +7389,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -7955,19 +7397,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -7986,6 +7424,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -7993,19 +7432,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8024,6 +7459,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8031,19 +7467,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8062,6 +7494,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8069,19 +7502,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8100,6 +7529,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8107,19 +7537,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8138,6 +7564,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8145,19 +7572,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8176,6 +7599,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8183,19 +7607,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8214,6 +7634,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8221,19 +7642,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8252,6 +7669,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8259,19 +7677,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8290,6 +7704,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8297,19 +7712,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8328,6 +7739,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8335,19 +7747,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8366,6 +7774,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8373,19 +7782,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8404,6 +7809,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8411,19 +7817,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8442,6 +7844,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8449,19 +7852,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8480,6 +7879,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8487,19 +7887,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8518,6 +7914,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8525,19 +7922,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8556,6 +7949,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8563,19 +7957,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8594,6 +7984,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8601,19 +7992,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8632,6 +8019,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "32P",
+    "shortName": "A320",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": true,
@@ -8639,19 +8027,15 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker DEF"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "Stowage 211"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "FE",
@@ -8670,6 +8054,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -8686,10 +8071,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -8708,6 +8089,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -8724,10 +8106,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -8746,6 +8124,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "None",
     "livery": "Bespoke",
     "newShorthaulSeat": false,
@@ -8764,10 +8143,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
         "location": "AFT Wardrobe"
       },
       {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
-      },
-      {
         "code": "FE",
         "location": "x1 FWD Crew Seat, x1 No 3 Crew Seat, x1 No 5 Crew Seat"
       },
@@ -8784,6 +8159,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -8800,10 +8176,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -8822,6 +8194,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -8838,10 +8211,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -8860,6 +8229,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -8876,10 +8246,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -8898,6 +8264,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -8914,10 +8281,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -8936,6 +8299,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -8952,10 +8316,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -8974,6 +8334,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -8990,10 +8351,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -9012,6 +8369,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9028,10 +8386,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -9050,6 +8404,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "319",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9066,10 +8421,6 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
       {
         "code": "RES",
         "location": "AFT Wardrobe"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
       },
       {
         "code": "FE",
@@ -9088,6 +8439,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9095,23 +8447,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9126,6 +8474,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "None",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9133,23 +8482,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9164,6 +8509,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9171,23 +8517,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9202,6 +8544,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9209,23 +8552,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9240,6 +8579,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9247,23 +8587,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9278,6 +8614,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9285,23 +8622,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9316,6 +8649,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9323,23 +8657,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9354,6 +8684,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9361,23 +8692,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9392,6 +8719,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9399,23 +8727,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9430,6 +8754,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "haul": "shorthaul",
     "baseSection": "Main fleet",
     "airfile": "31C",
+    "shortName": "A319",
     "wifiType": "BA-WiFi (Free Messaging)",
     "livery": "Standard",
     "newShorthaulSeat": false,
@@ -9437,23 +8762,19 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "sepEquipment": [
       {
         "code": "AED",
-        "location": "AFT Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-right"
       },
       {
         "code": "M5",
-        "location": "AFT Overhead Locker ABC"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "RES",
-        "location": "AFT Overhead Locker ABC"
-      },
-      {
-        "code": "RESTRAINT",
-        "location": "FWD Overhead Locker DEF"
+        "location": "AFT Overhead Locker on aircraft-left"
       },
       {
         "code": "FE",
-        "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+        "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
       },
       {
         "code": "WEX",
@@ -9537,6 +8858,8 @@ globalThis.AIRCRAFT_REGISTRATION_ORDER = Object.freeze([
   "ZBLJ",
   "ZBLK",
   "ZBLL",
+  "ZBXA",
+  "ZBXB",
   "RAES",
   "VIIA",
   "VIIB",

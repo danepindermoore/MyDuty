@@ -10,311 +10,1163 @@ globalThis.AOR_77L = {
   "positions": [
     {
       "number": 1,
-      "title": "Inflight Manager",
+      "title": "SCCM - IFM",
       "role": "IFM",
-      "displayTitle": "No 1 - Inflight Manager",
+      "displayTitle": "No. 1 (SCCM - IFM)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Overall responsibility for the aircraft. Club World service for rows 14 to 10 on aircraft-left.",
+        "cabin": [
+          "CW"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D1L",
+        "descriptor": "NA",
+        "facing": "AFT",
+        "full": "D1L: AFT"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "D1L",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "NA",
+        "pointsOut": [
+          "NA"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "SCCM workstation, 2 x Toilets at D1L"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "2nd Rest",
+      "additionalResponsibilities": [
+        "Boarding at D2L",
+        "Passenger announcements"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "Suite Demo Kit",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "P.H2O",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "MP",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "WEX",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "RES",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "M5",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "SP",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "ELT",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "EW",
+          "qty": 2,
+          "locationType": "area"
+        },
+        {
+          "code": "AED",
+          "qty": 1,
+          "locationType": "area"
+        }
+      ],
+      "role2": "SCCM"
     },
     {
       "number": 2,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 2",
+      "title": "Cabin Crew - GCC 1",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 2 (Cabin Crew - GCC 1)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Club World service for rows 1 to 7 on aircraft-left.",
+        "cabin": [
+          "CW"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D2L",
+        "descriptor": "NA",
+        "facing": "AFT",
+        "full": "D2L: AFT"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "D2L",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Row 10 on aircraft-left",
+        "pointsOut": [
+          "D3LR followed by D2LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "MID Club World Galley, D2L to AFT Club World cabin on aircraft-left"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "1st Rest",
+      "additionalResponsibilities": [
+        "NA"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "Suite Demo Kit",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "M2",
+          "qty": 1,
+          "locationType": "area"
+        }
+      ],
+      "role2": "GCC 1"
     },
     {
       "number": 3,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 3",
+      "title": "Cabin Crew - GCC 2",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 3 (Cabin Crew - GCC 2)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Inflight Retail, Works in WTP and WT",
+        "cabin": [
+          "WT",
+          "WTP"
+        ],
+        "extraCrew": [
+          "With 11 crew, serves with No. 4 from the front of WTP on aircraft left towards the rear"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D3L",
+        "descriptor": "NA",
+        "facing": "AFT",
+        "full": "D3L: AFT"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "D3L",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Front of WTP cabin on aircraft-left",
+        "pointsOut": [
+          "D3LR followed by D2LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "World Traveller Plus cabin"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "2nd Rest",
+      "additionalResponsibilities": [
+        "Boarding alongside No. 1 at D2L",
+        "Inflight Retail unless assigned GCC 2 (then No. 8 takes over)"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DEM",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "ILJ",
+          "qty": 6,
+          "locationType": "area"
+        },
+        {
+          "code": "SP",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "LCO",
+          "qty": 2,
+          "locationType": "area"
+        },
+        {
+          "code": "S EXT",
+          "qty": 10,
+          "locationType": "area"
+        }
+      ],
+      "role2": "GCC 2"
     },
     {
       "number": 4,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 4",
+      "title": "IFL - Acting SCCM",
+      "role": "IFL",
+      "displayTitle": "No. 4 (IFL - Acting SCCM)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Responsible for WT and WTP, May choose to be Galley Operator, Delivers WTP pre-takeoff drinks on aircraft-left",
+        "cabin": [
+          "WT",
+          "WTP"
+        ],
+        "extraCrew": [
+          "With 11 crew, serves with No. 3 from the front of WTP on aircraft left towards the rear"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D4L",
+        "descriptor": "NA",
+        "facing": "FWD",
+        "full": "D4L: FWD"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "D4L",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Adjacent to D3L",
+        "pointsOut": [
+          "D4LR followed by D3LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "Left World Traveller cabin, 2 x Toilets at D3L, 1 x Toilet at D4L"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "1st Rest",
+      "additionalResponsibilities": [
+        "Safety and security check the additional unoccupied crew seat in the area if No. 12 is not carried"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DEM",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "ELT",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "SP",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "NC",
+          "qty": 3,
+          "locationType": "area"
+        },
+        {
+          "code": "Therapeutic Masks",
+          "qty": 4,
+          "locationType": "area"
+        },
+        {
+          "code": "JEM",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "EXT",
+          "qty": 20,
+          "locationType": "area"
+        }
+      ],
+      "role2": "Acting SCCM"
     },
     {
       "number": 5,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 5",
+      "title": "Cabin Crew - Galley Operator",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 5 (Cabin Crew - Galley Operator)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Club World Galley Operator. Flight Crew Service Delivery.",
+        "cabin": [
+          "CW"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D1R",
+        "descriptor": "NA",
+        "facing": "AFT",
+        "full": "D1R: AFT"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "D1R",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Row 1 on aircraft-right",
+        "pointsOut": [
+          "D2LR followed by D1LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "FIRST forward galley, OFCR"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "2nd Rest",
+      "additionalResponsibilities": [
+        "Boarding at D1L if two doors are used",
+        "Safety and security check the additional unoccupied crew seat in the area if No. 11 is not carried",
+        "Door coverage on ground: D1LR"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "Suite Demo Kit",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "SP",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "WCH",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "PRM",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "M2",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "rest"
+        },
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "rest"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "rest"
+        },
+        {
+          "code": "PO",
+          "qty": 2,
+          "locationType": "rest"
+        },
+        {
+          "code": "FE",
+          "qty": 1,
+          "locationType": "rest"
+        }
+      ],
+      "role2": "Galley Operator"
     },
     {
       "number": 6,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 6",
+      "title": "Cabin Crew",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 6 (Cabin Crew)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Club World service for rows 1 to 7 on aircraft-right.",
+        "cabin": [
+          "CW"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D2R",
+        "descriptor": "NA",
+        "facing": "AFT",
+        "full": "D2R: AFT"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "D2R",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Row 4 on aircraft-right",
+        "pointsOut": [
+          "D2LR followed by D1LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "FWD Club World cabin on aircraft-right"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "1st Rest",
+      "additionalResponsibilities": [
+        "Door coverage on ground: D2LR"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "Suite Demo Kit",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "SP",
+          "qty": 2,
+          "locationType": "area"
+        }
+      ]
     },
     {
       "number": 7,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 7",
+      "title": "Cabin Crew - GCC 3",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 7 (Cabin Crew - GCC 3)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Community Fund / Flying Start, Works in WTP and WT",
+        "cabin": [
+          "WT",
+          "WTP"
+        ],
+        "extraCrew": [
+          "With 11 crew, serves with No. 10 from the front of WTP on aircraft right towards the rear"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D3R",
+        "descriptor": "NA",
+        "facing": "AFT",
+        "full": "D3R: AFT"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "D3R",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Front of FWD WT cabin on aircraft-right",
+        "pointsOut": [
+          "D3LR followed by D2LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "Right World Traveller cabin, 1 x Toilet at D3R, OFAR"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "1st Rest",
+      "additionalResponsibilities": [
+        "Door coverage on ground: D3LR"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DEM",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "FE",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "LJ",
+          "qty": 10,
+          "locationType": "area"
+        },
+        {
+          "code": "LCO",
+          "qty": 4,
+          "locationType": "area"
+        },
+        {
+          "code": "ILJ",
+          "qty": 14,
+          "locationType": "area"
+        },
+        {
+          "code": "Therapeutic Masks",
+          "qty": 4,
+          "locationType": "area"
+        },
+        {
+          "code": "SP",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "FE",
+          "qty": 2,
+          "locationType": "rest"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "rest"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "rest"
+        },
+        {
+          "code": "PO",
+          "qty": 8,
+          "locationType": "rest"
+        },
+        {
+          "code": "ET",
+          "qty": 2,
+          "locationType": "rest"
+        }
+      ],
+      "role2": "GCC 3"
     },
     {
       "number": 8,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 8",
+      "title": "Cabin Crew",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 8 (Cabin Crew)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "WT and WTP Galley Operator if No. 4 is not operating the galley.",
+        "cabin": [
+          "WT",
+          "WTP"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D4R",
+        "descriptor": "NA",
+        "facing": "FWD",
+        "full": "D4R: FWD"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "D4R",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Adjacent to D3R",
+        "pointsOut": [
+          "D4LR followed by D3LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "AFT World Traveller Galley, 1 x Toilet at D4R"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "2nd Rest",
+      "additionalResponsibilities": [
+        "Passenger announcements and PRAs",
+        "Takes over Inflight Retail if No. 3 is assigned GCC 2",
+        "Door coverage on ground: D4LR"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DEM",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "MP",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "WEX",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "FE",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "SP",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "M2",
+          "qty": 1,
+          "locationType": "area"
+        }
+      ]
     },
     {
       "number": 9,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 9",
+      "title": "Cabin Crew - GCC 4",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 9 (Cabin Crew - GCC 4)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Club World service for rows 14 to 10 on aircraft-right.",
+        "cabin": [
+          "CW"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D1L",
+        "descriptor": "NA",
+        "facing": "FWD",
+        "full": "D1L: FWD"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "NA",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Row 1 on aircraft-left",
+        "pointsOut": [
+          "D2L followed by D1LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "FWD Club World cabin on aircraft-left"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "2nd Rest",
+      "additionalResponsibilities": [
+        "Completes the pre-departure bar order on behalf of No. 1 using iOrder"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        }
+      ],
+      "role2": "GCC 4"
     },
     {
       "number": 10,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 10",
+      "title": "Cabin Crew",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 10 (Cabin Crew)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "Delivers WTP pre-takeoff drinks on aircraft-right",
+        "cabin": [
+          "WT",
+          "WTP"
+        ],
+        "extraCrew": [
+          "With 11 crew, serves with No. 7 from the front of WTP on aircraft right towards the rear"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D2R",
+        "descriptor": "NA",
+        "facing": "FWD",
+        "full": "D2R: FWD"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "NA",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "Row 10 on aircraft-right",
+        "pointsOut": [
+          "D3LR followed by D2LR"
+        ]
       },
       "aor": {
-        "hasAor": false,
-        "area": null
+        "hasAor": true,
+        "area": "D2R to AFT Club World cabin on aircraft-right, 1 x Toilet at D2R"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "1st Rest",
+      "additionalResponsibilities": [
+        "NA"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "Suite Demo Kit",
+          "qty": 1,
+          "locationType": "area"
+        },
+        {
+          "code": "FE",
+          "qty": 1,
+          "locationType": "area"
+        }
+      ]
     },
     {
       "number": 11,
-      "title": null,
-      "role": null,
-      "displayTitle": "No 11",
+      "title": "Cabin Crew",
+      "role": "Cabin Crew",
+      "displayTitle": "No. 11 (Cabin Crew)",
       "service": {
-        "summary": "Position-specific service, AOR, seating, safety demonstration and equipment-check details are not mapped in this dataset. Refer to the aircraft AOR source document.",
-        "cabin": []
+        "summary": "NA",
+        "cabin": [
+          "Varied"
+        ],
+        "extraCrew": [
+          "Supports Club World pre-boarding service",
+          "Assists with WTP and WT overhead lockers during boarding",
+          "Serves rows 39–44 towards the rear on aircraft left and then the same rows on aircraft right"
+        ]
       },
       "seating": {
-        "seat": null,
-        "descriptor": null,
-        "facing": null,
-        "full": "See aircraft AOR source document"
+        "seat": "D1R",
+        "descriptor": "NA",
+        "facing": "FWD",
+        "full": "D1R: FWD"
       },
-      "doorResponsibility": null,
+      "doorResponsibility": "NA",
       "demo": {
-        "position": null,
-        "pointsOut": []
+        "position": "NA",
+        "pointsOut": [
+          "NA"
+        ]
       },
       "aor": {
         "hasAor": false,
-        "area": null
+        "area": "NA"
       },
-      "rest": null,
-      "additionalResponsibilities": [],
-      "equipmentChecks": []
+      "rest": "2nd Rest",
+      "additionalResponsibilities": [
+        "NA"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FE",
+          "qty": 1,
+          "locationType": "area"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Cabin Crew",
+      "displayTitle": "No. 12 (Cabin Crew)",
+      "role": "Cabin Crew",
+      "seating": {
+        "seat": "D4L",
+        "descriptor": "NA",
+        "facing": "AFT",
+        "full": "D4L: AFT"
+      },
+      "doorResponsibility": "NA",
+      "rest": "IFM Discretion",
+      "service": {
+        "summary": "NA",
+        "cabin": [
+          "IFM Discretion"
+        ]
+      },
+      "demo": {
+        "position": "NA",
+        "pointsOut": [
+          "NA"
+        ]
+      },
+      "aor": {
+        "hasAor": false,
+        "area": "NA"
+      },
+      "additionalResponsibilities": [
+        "NA"
+      ],
+      "equipmentChecks": [
+        {
+          "code": "ET",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "HVT",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PBE",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "LJ",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "FG",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "PO",
+          "qty": 1,
+          "locationType": "seat"
+        },
+        {
+          "code": "DDC",
+          "qty": 1,
+          "locationType": "seat"
+        }
+      ]
     }
   ]
 };

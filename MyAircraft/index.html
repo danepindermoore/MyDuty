@@ -3,13 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MyAircraft</title>
-  <meta name="description" content="Select an aircraft to view its briefing options as well as the operating crew’s AORs." />
-  <link rel="icon" href="../favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
-  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/css/fbp-shared.css">
+  <title>MyAircraft | MyDuty</title>
+  <meta name="theme-color" content="#071b3d">
+  <meta name="application-name" content="MyDuty">
+  <meta name="apple-mobile-web-app-title" content="MyDuty">
+  <meta name="description" content="Aircraft briefing information by aircraft type or registration." />
+  <link rel="icon" href="../favicon.ico?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=2">
+  <link rel="stylesheet" href="../assets/css/fbp-shared.css?v=7">
   <style>
     .briefing-shell {
       --panel:rgba(9,30,59,.96);
@@ -22,7 +25,7 @@
       --cw:#4e86ff;
       --wtp:#ff5252;
       --wt:#f0c21a;
-      --aor-fill:rgba(200,16,46,.22);
+      --aor-fill:rgba(200,16,46,.30);
       --aor-stroke:rgba(200,16,46,.95);
       --chip-bg:rgba(117,184,223,.08);
       --chip-border:rgba(117,184,223,.22);
@@ -36,7 +39,6 @@
     }
     body {
       margin:0;
-      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
       color:var(--text);
     }
     .briefing-controls {
@@ -63,11 +65,12 @@
     .briefing-card p,.section p,.section ul{margin:0;color:var(--muted);line-height:1.65;font-size:.96rem}
     .hero-copy h1{margin:0 0 10px;font-size:clamp(2rem,4vw,3.1rem);line-height:.95;letter-spacing:-.04em}
     .hero-copy p{max-width:760px}
-    .control-label{color:var(--muted);font-size:.9rem;margin-bottom:9px}
-    .registration-lookup{margin-top:14px}
+    .aircraft-generic-notice{margin-top:8px!important;color:#ff7588!important;font-weight:750!important}
+    .control-label{display:block;color:var(--muted);font-size:.9rem;margin-bottom:9px}
+    .registration-lookup{margin-top:0;min-width:0}
     .registration-lookup[hidden]{display:none}
     .registration-lookup label{display:block;margin:0 0 7px;color:var(--text);font-size:.9rem;font-weight:750}
-    .registration-entry{display:flex;align-items:center;gap:0;max-width:420px;border:1px solid var(--line-2);border-radius:12px;background:var(--panel-2);overflow:hidden}
+    .registration-entry{display:flex;align-items:center;gap:0;width:100%;max-width:none;min-height:50px;box-sizing:border-box;border:1px solid var(--line-2);border-radius:12px;background:var(--panel-2);overflow:hidden}
     .registration-prefix{padding:11px 0 11px 12px;color:var(--text);font:inherit;font-weight:800}
     .registration-lookup input{width:100%;min-width:0;border:0;outline:0;padding:11px 12px 11px 5px;background:transparent;color:var(--text);font:inherit;letter-spacing:.08em;text-transform:uppercase}
     .registration-lookup input::placeholder{color:rgba(245,247,250,.52)}
@@ -81,20 +84,32 @@
     .aircraft-summary-details dt{color:var(--muted)}
     .aircraft-summary-details dd{margin:0;text-align:right;overflow-wrap:anywhere}
     .aircraft-summary-sep-title{display:block;margin-top:20px;padding-top:16px;border-top:1px solid var(--line-2)}
-    @media(max-width:520px){.aircraft-summary-details .aircraft-detail-row{grid-template-columns:1fr;gap:3px}.aircraft-summary-details dd{text-align:left}}
+    .aircraft-summary-sep-group{margin-top:12px}
+    .aircraft-summary-sep-group-title{display:block;margin-bottom:2px;font-size:.9rem}
+    .sep-equipment-locations{display:grid;gap:2px;text-align:right}
+    @media(max-width:520px){.aircraft-summary-details .aircraft-detail-row{grid-template-columns:1fr;gap:3px}.aircraft-summary-details dd,.sep-equipment-locations{text-align:left}}
     #registrationNotes:empty{display:none}
     #registrationNotes:not(:empty){margin-bottom:12px}
     .summary-sep-equipment{grid-column:1/-1}
     .summary-registration-error{margin-top:8px;color:var(--muted)}
     .aircraft-menu-back{margin-bottom:10px;min-height:40px;padding:8px 12px;border-radius:12px;border:1px solid var(--line-2);background:var(--panel-2);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
     .aircraft-menu-back[hidden]{display:none}
-    .aircraft-button-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+    .aircraft-button-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-top:14px}
+    .aircraft-choice-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+    .aircraft-select{display:block;width:100%;height:50px;box-sizing:border-box;min-height:50px;padding:10px 42px 10px 13px;border-radius:12px;border:1px solid var(--line-2);background:var(--panel-2);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+    .aircraft-select option{background:#17304c;color:#fff}
+    #pageIntro:empty,#selectorSummary:empty,.registration-message:empty{display:none}
+    .registration-lookup{margin-top:0;min-width:0}
+    @media(max-width:700px){.aircraft-choice-controls{grid-template-columns:minmax(0,1fr)}}
     .aircraft-code-btn{width:100%;min-width:0;min-height:50px;padding:7px 4px;border-radius:14px;border:1px solid var(--line-2);background:var(--panel-2);color:var(--text);font:inherit;font-weight:800;cursor:pointer;transition:transform .16s ease,border-color .16s ease,background .16s ease,box-shadow .16s ease}
     .aircraft-code-btn-shorthaul{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1;font-size:.8rem;letter-spacing:-.025em;white-space:nowrap}
     .position-panel[hidden]{display:none}
     .aircraft-code-btn:hover{transform:translateY(-1px);border-color:rgba(117,184,223,.42)}
     .aircraft-code-btn.active{background:linear-gradient(135deg,rgba(21,91,145,.48),rgba(200,16,46,.18));border-color:rgba(117,184,223,.5);box-shadow:0 10px 24px rgba(7,27,61,.28)}
     .action-row{display:flex;gap:10px;flex-wrap:wrap}
+    .additional-positions{margin-top:14px}
+    .additional-positions .action-row{margin-top:8px}
+    body.fbp-theme .additional-positions button[aria-pressed="true"]{border-color:var(--brand-sky);background:var(--surface-hover)}
     .btn{border:none;border-radius:14px;padding:13px 18px;cursor:pointer;font:inherit;font-weight:800;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
     .btn:hover{transform:translateY(-1px)}
     .btn.primary{background:linear-gradient(135deg,#155b91,#216da5);color:#fff;box-shadow:0 10px 24px rgba(7,27,61,.28)}
@@ -113,6 +128,7 @@
     .meta-stat-link:hover{border-color:rgba(117,184,223,.7);background:linear-gradient(135deg,rgba(21,91,145,.48),rgba(21,91,145,.2));transform:translateY(-1px)}
     .meta-stat-link:disabled{opacity:.58;cursor:not-allowed}
     .aircraft-wrap{display:flex;justify-content:center;padding:12px 0 4px}
+    .aor-mapping-notice{margin:12px 0 0;padding:9px 12px;border:1px solid rgba(255,205,92,.38);border-radius:12px;background:rgba(255,205,92,.09);color:#ffe2a0;font-size:.86rem;line-height:1.4}
     .diagram-shell{width:min(100%,440px);aspect-ratio:.44/1;position:relative}
     body.fbp-theme .diagram-shell.image-diagram button.position-hotspot{position:absolute;z-index:6;appearance:none;box-sizing:border-box!important;min-width:0!important;min-height:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:transparent!important;opacity:1!important;filter:none!important;box-shadow:none!important;outline:none!important;cursor:pointer;pointer-events:auto;-webkit-tap-highlight-color:transparent}
     body.fbp-theme .diagram-shell.image-diagram button.position-hotspot:hover,body.fbp-theme .diagram-shell.image-diagram button.position-hotspot:focus,body.fbp-theme .diagram-shell.image-diagram button.position-hotspot:focus-visible,body.fbp-theme .diagram-shell.image-diagram button.position-hotspot:active,body.fbp-theme .diagram-shell.image-diagram button.position-hotspot.active{background:transparent!important;color:transparent!important;opacity:1!important;filter:none!important;border:0!important;box-shadow:none!important;outline:none!important;transform:none!important}
@@ -130,6 +146,7 @@
     .pill{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);color:var(--text);font-size:.88rem}
     .section{margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08)}
     .section ul{padding-left:20px}
+    .section .extra-crew-heading{margin:16px 0 0;font-size:.95rem;font-weight:750}
     .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
     .chips{display:flex;flex-wrap:wrap;gap:10px}
     .equipment-chip{border:1px solid var(--chip-border);background:var(--chip-bg);color:#dff3ff;border-radius:14px;padding:10px 12px;font:inherit;cursor:pointer;transition:all .18s ease;user-select:none;white-space:nowrap}
@@ -153,6 +170,7 @@
     @media (max-width:720px){.meta-grid,.grid-2,.legend{grid-template-columns:1fr 1fr}.aircraft-button-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.seat-btn{width:34px;height:34px;font-size:.95rem}}
     @media (max-width:520px){.aircraft-button-grid,.legend,.grid-2{grid-template-columns:1fr}.meta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   </style>
+  <script src="../assets/js/fbp-shared.js?v=7"></script>
 </head>
 <body class="fbp-theme">
   <main class="fbp-shell">
@@ -169,7 +187,7 @@
       <div class="fbp-topbar">
         <div>
           <h1 class="fbp-title" id="pageTitle">MyAircraft</h1>
-          <p class="fbp-subtitle" id="pageIntro">Select an aircraft to view its briefing options as well as the operating crew’s AORs.</p>
+          <p class="fbp-subtitle" id="pageIntro"></p>
         </div>
         <div class="fbp-toolbar">
           <a class="fbp-button fbp-feedback-button" href="mailto:u155573@ba.com?subject=Feedback%20for%20MyAircraft"><span class="feedback-label"><span>MyAircraft</span><span>Feedback</span></span><span class="feedback-arrow" aria-hidden="true">↗</span></a>
@@ -180,22 +198,26 @@
     <section class="briefing-shell">
       <section class="briefing-controls">
         <div class="briefing-card hero-copy" hidden>
-          <div class="eyebrow">Flight Briefing Pack</div>
+          <div class="eyebrow">MyDuty</div>
           <h1 id="aircraftHeaderTitle">Aircraft Layout</h1>
           <p id="aircraftHeaderSub">Tap a numbered position to open its full briefing.</p>
+          <p id="genericAircraftNotice" class="aircraft-generic-notice" hidden></p>
         </div>
         <div class="briefing-card">
-          <div class="control-label" id="aircraftMenuLabel">Aircraft Type</div>
+          <label class="control-label" id="aircraftMenuLabel" for="aircraftFamilySelect">Choose aircraft from list or type your registration below</label>
           <button id="aircraftMenuBack" class="aircraft-menu-back" type="button" hidden>Back to Aircraft Types</button>
-          <div id="aircraftButtonGrid" class="aircraft-button-grid"></div>
-          <div id="registrationLookup" class="registration-lookup">
-            <label for="registrationInput">OR, Find Aircraft by Registration</label>
-            <div class="registration-entry"><span class="registration-prefix" aria-hidden="true">G-</span><input id="registrationInput" type="text" inputmode="text" autocomplete="off" maxlength="4" pattern="[A-Za-z0-9]{4}" aria-describedby="registrationMessage" placeholder="XLEA" /></div>
-            <div class="registration-message" id="registrationMessage" aria-live="polite">Enter the last four characters to open the aircraft briefing.</div>
+          <div class="aircraft-choice-controls">
+            <select id="aircraftFamilySelect" class="aircraft-select" aria-label="Choose an aircraft family"><option value="">Choose a family…</option></select>
+            <div id="registrationLookup" class="registration-lookup">
+            <div class="registration-entry"><span class="registration-prefix" aria-hidden="true">G-</span><input id="registrationInput" type="text" inputmode="text" autocomplete="off" maxlength="4" pattern="[A-Za-z0-9]{4}" aria-describedby="registrationMessage" placeholder="ZBXA" /></div>
+            <div class="registration-message" id="registrationMessage" aria-live="polite"></div>
+            </div>
           </div>
-          <div class="subtle" id="selectorSummary" style="margin-top:14px;">Select an aircraft type to view its briefing options.</div>
+          <div id="aircraftButtonGrid" class="aircraft-button-grid"></div>
+          <div class="subtle" id="selectorSummary" style="margin-top:14px;"></div>
         </div>
       </section>
+      <div id="aorMappingNotice" class="aor-mapping-notice" role="status" hidden>AOR mapping is not yet available for A380 or single aisle aircraft.</div>
 
       <section class="layout" hidden>
         <div class="left-stack">
@@ -207,7 +229,11 @@
               </div>
             </div>
             <div class="meta-grid" id="summaryStats"></div>
-            <div class="aircraft-wrap">
+            <div class="additional-positions" id="additionalPositions" role="group" aria-label="Additional crew positions" hidden>
+              <span class="subtle" aria-hidden="true">Additional crew positions</span>
+              <div class="action-row" id="additionalPositionButtons"></div>
+            </div>
+                        <div class="aircraft-wrap">
               <div class="diagram-shell">
                 <svg id="aircraftSvg" viewBox="0 0 420 980" xmlns="http://www.w3.org/2000/svg"></svg>
                 <div id="seatLayer" class="seat-layer"></div>
@@ -236,20 +262,23 @@ function loadScript(src){return new Promise((resolve,reject)=>{const existing=do
 const esc=v=>String(v).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#039;");
 const svgEl=(tag,attrs={})=>{const el=document.createElementNS(SVG_NS,tag);Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));return el};
 function expandAcronym(code){const groups=globalThis.ACRONYMS||{};for(const group of Object.values(groups)){if(group&&typeof group==="object"&&code in group)return group[code]}return code}
-function locationTypeLabel(type){switch((type||"").toLowerCase()){case"seat":return"Under crew seat";case"area":return"In assigned area";case"fcrc":return expandAcronym("FCRC");case"ccrc":return expandAcronym("CCRC");case"ofcr":return expandAcronym("OFCR");case"ofar":return expandAcronym("OFAR");default:return""}}
+function locationTypeLabel(type){switch((type||"").toLowerCase()){case"seat":return"Under crew seat";case"area":return"In assigned area";case"rest":return"In crew rest area";case"fcrc":return expandAcronym("FCRC");case"ccrc":return expandAcronym("CCRC");case"ofcr":return expandAcronym("OFCR");case"ofar":return expandAcronym("OFAR");default:return""}}
 function restSummary(meta){if(!meta.includesRestFacilities)return"No crew rest facilities";return[meta.flightCrewRest,meta.cabinCrewRest].filter(Boolean).map(expandAcronym).join(" + ")}
 function bootError(message){document.getElementById("positionContent").innerHTML=`<div class="error-box"><strong>Aircraft data not loaded.</strong><br>${esc(message)}</div>`}
-async function boot(){try{await loadScript(`${BASE_DATA_PATH}/acronyms.js`);await loadScript(`${BASE_DATA_PATH}/equipment.js`);await loadScript(`${BASE_DATA_PATH}/aircraft.js`);await loadScript(`${BASE_DATA_PATH}/aircraft-registrations.js`);await loadScript(`${BASE_DATA_PATH}/aircraft-diagrams.js`);if(!globalThis.AIRCRAFT||!globalThis.AIRCRAFT_ORDER)throw new Error(`Loaded ${BASE_DATA_PATH}/aircraft.js but AIRCRAFT or AIRCRAFT_ORDER is still missing.`);initApp()}catch(err){bootError(err.message)}}
+async function boot(){try{await loadScript(`${BASE_DATA_PATH}/acronyms.js`);await loadScript(`${BASE_DATA_PATH}/equipment.js`);await loadScript(`${BASE_DATA_PATH}/aircraft.js?v=20261127-seat-sides`);await loadScript(`${BASE_DATA_PATH}/aircraft-registrations.js?v=20261127-seat-sides`);await loadScript(`${BASE_DATA_PATH}/aircraft-diagrams.js`);if(!globalThis.AIRCRAFT||!globalThis.AIRCRAFT_ORDER)throw new Error(`Loaded ${BASE_DATA_PATH}/aircraft.js but AIRCRAFT or AIRCRAFT_ORDER is still missing.`);initApp()}catch(err){bootError(err.message)}}
 function initApp(){
-const pageTitle=document.getElementById("pageTitle"),pageIntro=document.getElementById("pageIntro"),aircraftButtonGrid=document.getElementById("aircraftButtonGrid"),aircraftMenuLabel=document.getElementById("aircraftMenuLabel"),aircraftMenuBack=document.getElementById("aircraftMenuBack"),aircraftHeaderTitle=document.getElementById("aircraftHeaderTitle"),aircraftHeaderSub=document.getElementById("aircraftHeaderSub"),summaryStats=document.getElementById("summaryStats"),aircraftSvg=document.getElementById("aircraftSvg"),seatLayer=document.getElementById("seatLayer"),aircraftMetaContent=document.getElementById("aircraftMetaContent"),positionContent=document.getElementById("positionContent"),positionPanel=document.getElementById("positionPanel"),selectorSummary=document.getElementById("selectorSummary"),aorCaption=document.getElementById("aorCaption"),registrationLookup=document.getElementById("registrationLookup"),registrationInput=document.getElementById("registrationInput");
+const pageTitle=document.getElementById("pageTitle"),pageIntro=document.getElementById("pageIntro"),aircraftButtonGrid=document.getElementById("aircraftButtonGrid"),aircraftFamilySelect=document.getElementById("aircraftFamilySelect"),aircraftMenuLabel=document.getElementById("aircraftMenuLabel"),aircraftMenuBack=document.getElementById("aircraftMenuBack"),aircraftHeaderTitle=document.getElementById("aircraftHeaderTitle"),aircraftHeaderSub=document.getElementById("aircraftHeaderSub"),summaryStats=document.getElementById("summaryStats"),aircraftSvg=document.getElementById("aircraftSvg"),seatLayer=document.getElementById("seatLayer"),aircraftMetaContent=document.getElementById("aircraftMetaContent"),positionContent=document.getElementById("positionContent"),positionPanel=document.getElementById("positionPanel"),selectorSummary=document.getElementById("selectorSummary"),aorCaption=document.getElementById("aorCaption"),genericAircraftNotice=document.getElementById("genericAircraftNotice"),registrationLookup=document.getElementById("registrationLookup"),registrationInput=document.getElementById("registrationInput");
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim(),ZONE_STYLES={F:{name:"First",color:css("--gold")},CW:{name:"Club World",color:css("--cw")},WTP:{name:"World Traveller Plus",color:css("--wtp")},WT:{name:"World Traveller",color:css("--wt")}};
-const clearDiagram=()=>{aircraftSvg.innerHTML="";aircraftSvg.setAttribute("viewBox","0 0 420 980");aircraftSvg.parentElement.classList.remove("image-diagram");aircraftSvg.parentElement.style.aspectRatio="";seatLayer.innerHTML="";aorCaption.textContent=""};
+const additionalPositions=document.getElementById("additionalPositions");
+const additionalPositionButtons=document.getElementById("additionalPositionButtons");
+const clearDiagram=()=>{aircraftSvg.innerHTML="";aircraftSvg.setAttribute("viewBox","0 0 420 980");aircraftSvg.parentElement.classList.remove("image-diagram");aircraftSvg.parentElement.style.aspectRatio="";seatLayer.innerHTML="";aorCaption.textContent="";additionalPositionButtons.replaceChildren();additionalPositions.hidden=true};
+const setAorMappingNotice=show=>{const notice=document.getElementById("aorMappingNotice");notice.textContent="AOR mapping is not yet available for A380 or single aisle aircraft.";notice.hidden=!show};
 const AIRCRAFT_FAMILIES=[
   {label:"A350",direct:{label:"351",code:"351"}},
   {label:"A380",options:[{label:"38A",code:"38A"},{label:"38T",code:"38T"}]},
   {label:"B777",options:["77S","77T","77M","77L","77H"].map(code=>({label:code,code}))},
   {label:"B787",options:["78E","789","78N","781","78Z"].map(code=>({label:code,code}))},
-  {label:"Shorthaul Airbus",options:[
+  {label:"A320 Family",options:[
     {label:"319",code:"319"},
     {label:"31C",code:"31C"},
     {label:"32P",options:[
@@ -275,7 +304,7 @@ const AIRCRAFT_FAMILIES=[
 ];
 function makeAircraftButton(label,{family=null,option=null,direct=false}={}){
   const btn=document.createElement("button");btn.type="button";btn.className="aircraft-code-btn";btn.textContent=label;
-  if(family?.label==="Shorthaul Airbus"&&!option&&!direct){btn.classList.add("aircraft-code-btn-shorthaul");btn.setAttribute("aria-label","Shorthaul Airbus");btn.innerHTML="<span>SH</span><span>AIRBUS</span>"}
+  if(family?.label==="A320 Family"&&!option&&!direct){btn.classList.add("aircraft-code-btn-shorthaul");btn.setAttribute("aria-label","A320 Family");btn.innerHTML="<span>SH</span><span>AIRBUS</span>"}
   if(family)btn.dataset.family=family.label;
   if(option){btn.dataset.aircraftCode=option.code;btn.dataset.aircraftLabel=option.displayLabel||option.label}
   if(direct){btn.dataset.aircraftCode=direct.code;btn.dataset.aircraftLabel=direct.label}
@@ -290,32 +319,35 @@ function makeAircraftButton(label,{family=null,option=null,direct=false}={}){
   return btn;
 }
 function renderFamilyMenu(){
-  aircraftMenuLabel.textContent="Aircraft Type";aircraftMenuBack.hidden=true;aircraftButtonGrid.innerHTML="";registrationLookup.hidden=false;
-  selectorSummary.textContent="Select an aircraft type to view its briefing options.";
-  AIRCRAFT_FAMILIES.forEach(family=>aircraftButtonGrid.appendChild(makeAircraftButton(family.label,{family,direct:family.direct})));
-  updateButtons();
+  aircraftMenuLabel.textContent="Choose aircraft from list or type your registration below";aircraftMenuBack.hidden=true;aircraftFamilySelect.hidden=false;aircraftButtonGrid.innerHTML="";registrationLookup.hidden=false;
+  aircraftFamilySelect.innerHTML='<option value="">Choose a family…</option>';
+  AIRCRAFT_FAMILIES.forEach(family=>{const option=document.createElement("option");option.value=family.label;option.textContent=family.label;aircraftFamilySelect.appendChild(option)});
+  selectorSummary.textContent="";
+  aircraftFamilySelect.onchange=()=>{const family=AIRCRAFT_FAMILIES.find(item=>item.label===aircraftFamilySelect.value);if(!family)return;if(family.label==="A350")selectAircraft(family.direct.code);else renderFamilyOptions(family)};
 }
 function renderFamilyOptions(family,parentFamily=null){
-  aircraftMenuLabel.textContent=`${family.label} options`;aircraftMenuBack.hidden=false;aircraftMenuBack.textContent=parentFamily?`Back to ${parentFamily.label}`:"Back to Aircraft Types";aircraftMenuBack.onclick=parentFamily?()=>renderFamilyOptions(parentFamily):returnToBriefingStart;aircraftButtonGrid.innerHTML="";
-  family.options.forEach(option=>aircraftButtonGrid.appendChild(makeAircraftButton(option.label,{family,option})));
-  selectorSummary.textContent="Select an aircraft configuration to load its briefing.";updateButtons();
+  setAorMappingNotice(false);
+  aircraftMenuLabel.textContent=`${family.label} · Choose an aircraft`;aircraftFamilySelect.hidden=false;aircraftFamilySelect.value=(parentFamily||family).label;aircraftMenuBack.hidden=!parentFamily;aircraftMenuBack.textContent=`Back to ${parentFamily?.label||"aircraft families"}`;aircraftMenuBack.onclick=()=>parentFamily?renderFamilyOptions(parentFamily):returnToBriefingStart;aircraftButtonGrid.innerHTML="";
+  const choices=family.direct?[family.direct]:(family.options||[]);
+  choices.forEach(option=>aircraftButtonGrid.appendChild(makeAircraftButton(option.label,{family,option})));
+  selectorSummary.textContent="";updateButtons();
 }
 function renderDeckOptions(code){
-  const family=AIRCRAFT_FAMILIES.find(item=>item.label==="A380");
-  aircraftMenuLabel.textContent=`${code} deck`;aircraftMenuBack.hidden=false;aircraftMenuBack.textContent="Back to A380 options";aircraftMenuBack.onclick=()=>renderFamilyOptions(family);aircraftButtonGrid.innerHTML="";
-  [{key:"MD",label:"Main Deck"},{key:"UD",label:"Upper Deck"}].forEach(deck=>{
-    const button=document.createElement("button");button.type="button";button.className="aircraft-code-btn";button.textContent=deck.label;button.dataset.aircraftCode=code;button.dataset.aircraftLabel=`${code} ${deck.key}`;button.addEventListener("click",()=>selectAircraft(code,null,deck.key,registrationInput.value||null));aircraftButtonGrid.appendChild(button);
-  });
-  selectorSummary.textContent=`Select Main Deck or Upper Deck for ${code}.`;updateButtons();
+  setAorMappingNotice(code==="38A");
+  aircraftMenuLabel.textContent="Choose aircraft from list or type your registration below";aircraftFamilySelect.hidden=false;aircraftFamilySelect.value="A380";aircraftMenuBack.hidden=true;aircraftButtonGrid.innerHTML="";
+  [{key:"MD",label:"Main Deck"},{key:"UD",label:"Upper Deck"}].forEach(deck=>{const button=document.createElement("button");button.type="button";button.className="aircraft-code-btn";button.textContent=deck.label;button.dataset.aircraftCode=code;button.dataset.aircraftLabel=`${code} ${deck.key}`;button.addEventListener("click",()=>selectAircraft(code,null,deck.key,registrationInput.value||null));aircraftButtonGrid.appendChild(button)});
+  selectorSummary.textContent="";updateButtons();
 }
 function returnToBriefingStart(){
+  setAorMappingNotice(false);
   STATE.activeCode=null;STATE.activeSelectorLabel=null;STATE.activeMeta=null;STATE.activeData=null;STATE.activePosition=null;STATE.activeDeck=null;
-  registrationLookup.hidden=false;registrationInput.value="";document.getElementById("registrationMessage").textContent="Enter the last four characters to open the aircraft briefing.";document.getElementById("registrationMessage").classList.remove("error");
+  registrationLookup.hidden=false;registrationInput.value="";document.getElementById("registrationMessage").textContent="";document.getElementById("registrationMessage").classList.remove("error");
   document.querySelector(".briefing-shell").classList.remove("has-aircraft");
   document.querySelector(".hero-copy").hidden=true;
   document.querySelector(".layout").hidden=true;
   pageTitle.textContent="MyAircraft";
-  pageIntro.textContent="Select an aircraft to view its briefing options as well as the operating crew’s AORs.";
+  pageIntro.textContent="";
+  genericAircraftNotice.hidden=true;genericAircraftNotice.textContent="";
   aircraftHeaderTitle.textContent="Aircraft Layout";
   aircraftHeaderSub.textContent="Tap a numbered position to open its full briefing.";
   clearDiagram();
@@ -333,7 +365,9 @@ if(globalThis[key])return applyAircraftDiagram(code,globalThis[key],deck);
 const meta=globalThis.AIRCRAFT[code];
 if(meta?.haul==="shorthaul"&&globalThis.AIRCRAFT_DIAGRAMS?.[code])return applyAircraftDiagram(code,{aircraftCode:code,positions:[]},deck);
 const configuredPath=meta?.dataPath;const path=configuredPath?(configuredPath.startsWith("data/")?`${BASE_DATA_PATH}/${configuredPath.slice(5)}`:configuredPath):`${BASE_DATA_PATH}/aircraft/${code}.js`;
-try{await loadScript(path)}catch(error){if(globalThis.AIRCRAFT_DIAGRAMS?.[code])return applyAircraftDiagram(code,{aircraftCode:code,positions:[]},deck);throw error}
+const dataUrl = new URL(path, document.baseURI);
+dataUrl.searchParams.set("v", "20261127-duty-columns");
+try{await loadScript(dataUrl.href)}catch(error){if(globalThis.AIRCRAFT_DIAGRAMS?.[code])return applyAircraftDiagram(code,{aircraftCode:code,positions:[]},deck);throw error}
 if(!globalThis[key])throw new Error(`Loaded ${path} but ${key} was not created.`);
 return applyAircraftDiagram(code,globalThis[key],deck)
 }
@@ -359,14 +393,37 @@ function renderConfiguredDiagram(data){
   if(defs.childElementCount)aircraftSvg.appendChild(defs);
   const aorLayer=svgEl("g",diagram.fuselageClipPath?{"clip-path":`url(#${clipId})`}:{});
   Object.entries(diagram.aorShapes||{}).forEach(([id,path])=>{
-    aorLayer.appendChild(svgEl("path",{d:path,fill:"var(--aor-fill)",stroke:"var(--aor-stroke)","stroke-width":"2",opacity:"0","data-aor-id":id}));
+    aorLayer.appendChild(svgEl("path",{d:path,fill:"var(--aor-fill)",stroke:diagram.aorOutlines?"none":"var(--aor-stroke)","stroke-width":diagram.aorOutlines?"0":String(diagram.aorStrokeWidth??2),opacity:"0","data-aor-id":id}));
+  });
+  Object.entries(diagram.aorOutlines||{}).forEach(([id,path])=>{
+    aorLayer.appendChild(svgEl("path",{d:path,fill:"none",stroke:"var(--aor-stroke)","stroke-width":String(diagram.aorOutlineWidth??2),"stroke-linejoin":"round",opacity:"0","data-aor-id":id}));
   });
   aircraftSvg.appendChild(aorLayer);
+  if(data.aircraftCode==="77M"){
+    const note=svgEl("text",{x:666,y:850,fill:"#fff","font-size":"24","font-weight":"700"});
+    ["• No 5 secures First Galley","• No 3 secures WTP","• No 10 & No 11 secure","AFT CW Cabin"].forEach((line,index)=>{
+      const item=svgEl("tspan",{x:index===3?686:666,dy:index===0?0:index===3?"1.2em":"2.4em"});
+      item.textContent=line;
+      note.appendChild(item);
+    });
+    aircraftSvg.appendChild(note);
+  }
+  if(data.aircraftCode==="77S"||data.aircraftCode==="77T"){
+    const noteY=data.aircraftCode==="77S"?1740:1810;
+    const note=svgEl("text",{x:670,y:noteY,fill:"#fff","font-size":"24","font-weight":"700"});
+    [["• No 8: Emergency Demo",670,0],["Only",692,"1.2em"]].forEach(([line,x,dy])=>{
+      const item=svgEl("tspan",{x,dy});
+      item.textContent=line;
+      note.appendChild(item);
+    });
+    aircraftSvg.appendChild(note);
+  }
   const demoLayer=svgEl("g",{"data-demo-layer":String(data.aircraftCode),"aria-hidden":"true"});
+  const demoMarkerScale=data.aircraftCode==="351"?1:width/380;
   Object.entries(diagram.demoPoints||{}).forEach(([number,[x,y]])=>{
-    const marker=svgEl("g",{"data-demo-position":number,opacity:"0",transform:`translate(${x} ${y})`});
-    marker.appendChild(svgEl("circle",{cx:0,cy:0,r:10,fill:"#101a2b",stroke:"#fff","stroke-width":"1.5"}));
-    const label=svgEl("text",{x:0,y:3.5,"text-anchor":"middle",fill:"#fff","font-size":"9","font-weight":"700","font-family":"Arial, sans-serif"});
+    const marker=svgEl("g",{"data-demo-position":number,opacity:["351","77H","77M","77T","77L","77S","78E","78N","789","781","78Z","38A"].includes(data.aircraftCode)?"1":"0",transform:`translate(${x} ${y})`});
+    marker.appendChild(svgEl("circle",{cx:0,cy:0,r:10*demoMarkerScale,fill:"#101a2b",stroke:"#fff","stroke-width":1.5*demoMarkerScale}));
+    const label=svgEl("text",{x:0,y:3.5*demoMarkerScale,"text-anchor":"middle",fill:"#fff","font-size":9*demoMarkerScale,"font-weight":"700"});
     label.textContent=number;
     marker.appendChild(label);
     demoLayer.appendChild(marker);
@@ -393,8 +450,8 @@ function renderConfiguredDiagram(data){
     seatLayer.appendChild(button);
   });
 }
-function setDemoMarker(pos){aircraftSvg.querySelectorAll("[data-demo-position]").forEach(el=>el.setAttribute("opacity","0"));if(!STATE.activeData?.diagram?.demoPoints||!pos?.demo?.position)return;const marker=aircraftSvg.querySelector(`[data-demo-position="${pos.number}"]`);if(marker)marker.setAttribute("opacity","1")}
-function setAorOverlay(pos){aorCaption.textContent="";aircraftSvg.querySelectorAll("[data-aor-id]").forEach(el=>el.setAttribute("opacity","0"));if(!STATE.activeData?.diagram?.aorAreaIds||!pos?.aor?.hasAor||!pos.aor.area)return;const ids=STATE.activeData.diagram.aorAreaIds[pos.aor.area]||[];ids.forEach(id=>{const el=aircraftSvg.querySelector(`[data-aor-id="${id}"]`);if(el)el.setAttribute("opacity","1")});if(ids.length)aorCaption.textContent=`AOR highlighted: ${pos.aor.area}`}
+function setDemoMarker(pos){const showAll=!pos&&["351","77H","77M","77T","77L","77S","78E","78N","789","781","78Z","38A"].includes(STATE.activeData?.aircraftCode);aircraftSvg.querySelectorAll("[data-demo-position]").forEach(el=>{const visible=pos?Number(el.dataset.demoPosition)===Number(pos.number):showAll;el.setAttribute("opacity",visible?"1":"0")})}
+function setAorOverlay(pos){aorCaption.textContent="";aircraftSvg.querySelectorAll("[data-aor-id]").forEach(el=>el.setAttribute("opacity","0"));if(!pos)return;const diagram=STATE.activeData?.diagram;const mappedIds=diagram?.aorPositionIds?.[pos.number];const ids=mappedIds??(pos.aor?.hasAor?diagram?.aorAreaIds?.[pos.aor.area]:null)??[];ids.forEach(id=>{aircraftSvg.querySelectorAll(`[data-aor-id="${id}"]`).forEach(el=>el.setAttribute("opacity","1"))});if(ids.length)aorCaption.textContent=mappedIds?`AOR highlighted: No. ${pos.number}`:`AOR highlighted: ${pos.aor.area}`}
 const CABIN_DISPLAY_ORDER=[{code:"F",breakdownCode:"F",name:"First",seatKey:"first"},{code:"J",breakdownCode:"CW",name:"Club World",seatKey:"clubWorld"},{code:"W",breakdownCode:"WTP",name:"World Traveller Plus",seatKey:"worldTravellerPlus"},{code:"M",breakdownCode:"WT",name:"World Traveller",seatKey:"worldTraveller"},{code:"CE",breakdownCode:"CE",name:"Club Europe",seatKey:"clubEurope"},{code:"ET",breakdownCode:"ET",name:"Euro Traveller",seatKey:"euroTraveller"}];
 const REST_AREA_NAMES={OFCR:"Overhead Flight Crew Rest",OFAR:"Overhead Flight Attendant Rest",FCRC:"Flight Crew Rest Compartment",CCRC:"Cabin Crew Rest Compartment"};
 function summaryList(items,emptyText="None listed"){return items.length?`<ul class="summary-list">${items.map(item=>`<li>${esc(item)}</li>`).join("")}</ul>`:`<span>${esc(emptyText)}</span>`}
@@ -412,18 +469,10 @@ function renderAircraftSummary(meta,data){
   const detailValue=value=>value===null||value===undefined||value===""?"Not listed":value;
   const restName=value=>value?REST_AREA_NAMES[value]||value:"Not listed";
   const equipment=matching?.sepEquipment||meta.emergencyEquipmentSummary||[];
-  const equipmentLabel=[
-    ["AED","AED (Defibrillator)",["AED"]],
-    ["M5","M5 Medical Kit",["M5"]],
-    ["RES","Resuscitation Kit",["RES"]],
-    ["RESTRAINT","Restraint Kit",["RESTRAINT","RK"]],
-    ["FE","Fire Extinguishers",["FE"]],
-    ["WEX","Water Extinguishers",["WEX"]]
+  const equipmentGroups=[
+    {title:"Medical",items:[["AED (Defibrillator)",["AED"]],["M5 Medical Kit",["M5"]],["Resus Kit",["RES"]]]},
+    {title:"SFF",items:[["Fire Extinguishers",["FE"]],["Water Extinguishers",["WEX"]]]}
   ];
-  const equipmentRows=equipmentLabel.map(([code,label,aliases])=>{
-    const item=equipment.find(entry=>aliases.includes(String(entry.code).toUpperCase()));
-    return [label,item?.location||"Not listed"];
-  });
   let values;
   let sectionTitle;
   if(meta.haul==="shorthaul"){
@@ -431,7 +480,7 @@ function renderAircraftSummary(meta,data){
     const newSeat=registrationValue("newShorthaulSeat"),xlBins=registrationValue("xlOverheadBins");
     values=[
       ["Registration",matching?.registration||"Not entered"],
-      ["Short Name",detailValue(meta.shortName)],
+      ["Short Name",detailValue(registrationValue("shortName"))],
       ["Total Crew Seats",detailValue(crew.totalCrewSeats)],
       ["Standard Crew Compliment",detailValue(crew.standardCrewCompliment)],
       ["Legal Minimum Crew",detailValue(crew.legalMinimum)],
@@ -449,7 +498,7 @@ function renderAircraftSummary(meta,data){
     const clubWorldProduct=registrationValue("clubWorldProduct");
     values=[
       ["Registration",matching?.registration||"Not entered"],
-      ["Short Name",detailValue(meta.shortName)],
+      ["Short Name",detailValue(registrationValue("shortName"))],
       ["Total Crew Seats",detailValue(crew.totalCrewSeats)],
       ["Standard Crew Compliment",detailValue(crew.standardCrewCompliment)],
       ["Legal Minimum Crew",detailValue(crew.legalMinimum)],
@@ -465,8 +514,9 @@ function renderAircraftSummary(meta,data){
       ["Livery",detailValue(registrationValue("livery"))]
     ];
   }
-  const detailRows=values.filter(([,value])=>value!==null&&value!==undefined&&value!=="").map(([label,value])=>`<div class="aircraft-detail-row"><dt>${esc(label)}</dt><dd>${esc(String(value))}</dd></div>`).join("");
-  const sepRows=equipmentRows.map(([label,value])=>`<div class="aircraft-detail-row"><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("");
+  const detailRows=values.filter(([label,value])=>value!==null&&value!==undefined&&value!==""&&(matching||label!=="Registration")&&!(typeof value==="string"&&value.trim().toLowerCase()==="varies by registration"&&!matching)).map(([label,value])=>`<div class="aircraft-detail-row"><dt>${esc(label)}</dt><dd>${esc(String(value))}</dd></div>`).join("");
+  const sepLocation=value=>{const locations=String(value||"Not listed").split(/\s*,\s*/).filter(Boolean);return locations.length>1?`<div class="sep-equipment-locations">${locations.map(location=>`<div>${esc(location)}</div>`).join("")}</div>`:esc(locations[0]||"Not listed")};
+  const sepRows=equipmentGroups.map(group=>`<section class="aircraft-summary-sep-group"><strong class="aircraft-summary-sep-group-title">${esc(group.title)}</strong><dl class="aircraft-summary-details">${group.items.map(([label,aliases])=>{const item=equipment.find(entry=>aliases.includes(String(entry.code).toUpperCase()));return `<div class="aircraft-detail-row"><dt>${esc(label)}</dt><dd>${sepLocation(item?.location)}</dd></div>`}).join("")}</dl></section>`).join("");
   const error=registrationInput.value.trim()&&!matching?`<p class="summary-registration-error">${record?"This registration belongs to a different aircraft type.":"Registration not found in the fleet data."}</p>`:"";
   aircraftMetaContent.innerHTML=`${error}<div class="small-card aircraft-summary-list"><strong>${sectionTitle}</strong><dl class="aircraft-summary-details">${detailRows}</dl><strong class="aircraft-summary-sep-title">SEP Equipment</strong><dl class="aircraft-summary-details">${sepRows}</dl></div>`;
 }
@@ -505,7 +555,7 @@ function updateSepEquipment(meta){
     return;
   }
   const equipment=matchingRecord?registrationRecord.sepEquipment:(meta.emergencyEquipmentSummary||[]);
-  const items=(equipment||[]).map(item=>`${item.code}: ${item.location}`);
+  const items=(equipment||[]).filter(item=>!["RESTRAINT","RK"].includes(String(item.code).toUpperCase())).map(item=>`${item.code}: ${item.location}`);
   card.innerHTML=`<strong>SEP Equipment Summary</strong>${summaryList(items,"None listed")}`;
 }
 const DOCUNET_AOR_LINKS=Object.freeze({
@@ -537,10 +587,37 @@ const DOCUNET_AOR_LINKS=Object.freeze({
   const deliveryStandardsButton=deliveryUrl?`<a class="meta-stat meta-stat-link docunet-app-link" href="${esc(deliveryAppUrl)}" data-web-url="${esc(deliveryUrl)}" target="_blank" rel="noopener noreferrer"><strong>Delivery Standards</strong><span>Open in DocuNet</span></a>`:`<button class="meta-stat meta-stat-link" type="button" disabled><strong>Delivery Standards</strong><span>Link not listed</span></button>`;
   summaryStats.innerHTML=`<div class="meta-stat"><strong>${esc(String(crew.legalMinimum??"—"))}</strong><span>Legal Minimum Crew</span></div><div class="meta-stat"><strong>${esc(String(crew.standardCrewCompliment??"—"))}</strong><span>Standard Crew Compliment</span></div>${aorButton}${deliveryStandardsButton}`;
 }
+function renderAdditionalPositions(data){
+  const positions=(data.positions||[]).filter(pos=>!data.diagram.positionPanels?.[pos.number]&&pos.seating?.full&&pos.seating.full!=="NA");
+  additionalPositions.hidden=positions.length===0;
+  for(const pos of positions){
+    const button=document.createElement("button");
+    button.type="button";
+    button.dataset.position=String(pos.number);
+    button.textContent=`No. ${pos.number}`;
+    button.setAttribute("aria-label",`Show position ${pos.number} briefing`);
+    button.setAttribute("aria-pressed","false");
+    button.addEventListener("click",()=>{
+      if(STATE.activePosition?.number===pos.number)showAllPositionsList();
+      else window.__openPosition(pos.number);
+    });
+    additionalPositionButtons.appendChild(button);
+  }
+}
+function updatePositionButtons(){
+  for(const container of [seatLayer,additionalPositionButtons]){
+    container.querySelectorAll("button[data-position]").forEach(button=>{
+      const active=Number(button.dataset.position)===STATE.activePosition?.number;
+      button.classList.toggle("active",active);
+      button.setAttribute("aria-pressed",String(active));
+    });
+  }
+}
 function renderAircraft(meta,data){
   pageTitle.textContent="MyAircraft";
   selectorSummary.textContent=`${meta.selectorLabel} · ${meta.fullName} · ${meta.configName}`;
   aircraftHeaderTitle.textContent=`${meta.selectorLabel} · ${meta.fullName}`;
+  const selectedCode=meta.airfile||meta.code;setAorMappingNotice(["38A","38T"].includes(selectedCode)||meta.haul==="shorthaul");
   aircraftHeaderSub.textContent=data.diagram&&Object.keys(data.diagram.positionPanels||{}).length
     ?`Select a numbered crew position to view its briefing and AOR${meta.deck?` · ${meta.deck==="MD"?"Main Deck":"Upper Deck"}`:""}`
     :data.diagram?`${meta.deck?`${meta.deck==="MD"?"Main Deck":"Upper Deck"} aircraft layout`:"Aircraft layout"}`
@@ -548,31 +625,56 @@ function renderAircraft(meta,data){
   const crew=data?.crew||meta.crew||{};
   updateSummaryStats(meta,data);
   renderAircraftSummary(meta,data);
-  if(data.diagram?.image)renderConfiguredDiagram(data);
+  if(data.diagram?.image){
+    renderConfiguredDiagram(data);
+    if(!meta.deck)renderAdditionalPositions(data);
+  }
   else renderGeneric(meta,data);
   showAllPositionsList();
 }
-function formatBullets(text){if(!text||String(text).trim()==="")return `<p>None</p>`;const parts=String(text).split(",").map(s=>s.trim()).filter(Boolean);if(!parts.length)return `<p>None</p>`;return `<ul>${parts.map(item=>`<li>${esc(item)}</li>`).join("")}</ul>`}
-function setActivePosition(number){const pos=(STATE.activeData?.positions||[]).find(p=>p.number===number);if(!pos)return;STATE.activePosition=pos;positionPanel.hidden=false;const hasAor=!!pos?.aor?.hasAor,doorText=pos.doorResponsibility||"None",restText=pos.rest||"None",serviceCabins=(pos.service?.cabin||[]).map(expandAcronym).join(" · ")||"None";let demo=`<ul><li>Position: None</li><li>Points out: None</li></ul>`;if(pos.demo){const p=pos.demo.position==null?"None":pos.demo.position,pts=pos.demo.pointsOut&&pos.demo.pointsOut.length?pos.demo.pointsOut.join(", "):"None";demo=`<ul><li>Position: ${esc(p)}</li><li>Points out: ${esc(pts)}</li></ul>`}positionContent.innerHTML=`<div class="title-row"><div><h3 class="position-name">${esc(pos.displayTitle||`Position ${pos.number}`)}</h3><div class="subtle">${esc(pos.seating?.full||"Seat not listed")}</div></div><div class="badge">${hasAor?"AOR assigned":"No AOR"}</div></div><div class="pill-row"><div class="pill">Door: ${esc(doorText)}</div><div class="pill">Rest: ${esc(restText)}</div><div class="pill">Cabin: ${esc(serviceCabins)}</div></div><div class="section"><h3>Service Delivery</h3>${formatBullets(pos.service?.summary)}</div><div class="section"><h3>Safety Demo</h3>${demo}</div><div class="section"><h3>Area of Responsibility (AOR)</h3><p>${hasAor?esc(pos.aor.area):"None"}</p></div><div class="section"><h3>Additional Responsibilities</h3>${pos.additionalResponsibilities?.length?`<ul>${pos.additionalResponsibilities.map(item=>`<li>${esc(item)}</li>`).join("")}</ul>`:`<p>None</p>`}</div><div class="section"><h3>Pre-Flight SEP Equipment Checks</h3><div class="chips">${(pos.equipmentChecks||[]).map(item=>{const fullName=globalThis.EQUIPMENT?.[item.code]||item.code,locationName=locationTypeLabel(item.locationType),qty=item.qty&&item.qty>1?`<span class="qty">${item.qty}</span>`:"";return `<button type="button" class="equipment-chip ${esc(item.locationType||"area")}" onclick="window.__toggleEquipmentChip(this)" aria-expanded="false">${qty}<span class="code">${esc(item.code)}</span><span class="full-name">— ${esc(fullName)}</span>${locationName?`<span class="location-name">· ${esc(locationName)}</span>`:""}</button>`}).join("")}</div></div>`;setAorOverlay(pos);setDemoMarker(pos);seatLayer.querySelectorAll(".seat-btn,.position-hotspot").forEach(btn=>{const active=Number(btn.dataset.position)===STATE.activePosition?.number;btn.classList.toggle("active",active);btn.setAttribute("aria-pressed",active?"true":"false")})}
-function showAllPositionsList(){if(!STATE.activeData)return;STATE.activePosition=null;positionPanel.hidden=true;setAorOverlay(null);setDemoMarker(null);seatLayer.querySelectorAll(".seat-btn,.position-hotspot").forEach(btn=>{btn.classList.remove("active");btn.setAttribute("aria-pressed","false")})}
-async function selectAircraft(code,displayLabel=null,deck=null,registration=null){setRegistrationExample(code);
+function formatBullets(text, firstItem){
+  const parts=Array.isArray(text)?[...text]:String(text??"").split(",").map(item=>item.trim()).filter(Boolean);
+  if(firstItem&&firstItem!=="NA"){
+    if(parts.length===1&&parts[0]==="NA")parts.length=0;
+    parts.unshift(firstItem);
+  }
+  return parts.length?`<ul>${parts.map(item=>`<li>${esc(item)}</li>`).join("")}</ul>`:`<p>NA</p>`;
+}
+function formatServiceDelivery(pos){
+  const service=pos.service??{};
+  if(!service.extraCrew?.length)return formatBullets(service.summary,pos.role2);
+  const standardCrew=(STATE.activeData?.crew??STATE.activeMeta?.crew)?.standardCrewCompliment;
+  const optional=standardCrew!=null&&pos.number>standardCrew;
+  const regular=optional?"":formatBullets(service.summary,pos.role2);
+  const extra=formatBullets(service.extraCrew,optional?pos.role2:null);
+  return `${regular}<h4 class="extra-crew-heading">Operating with extra crew</h4>${extra}`;
+}
+function setActivePosition(number){
+  const pos=(STATE.activeData?.positions||[]).find(p=>p.number===number);
+  if(!pos)return;
+  const role=String(pos.role??"").trim();
+  const positionHeading=role&&role!=="NA"?`No. ${pos.number} (${role})`:`No. ${pos.number}`;
+  STATE.activePosition=pos;positionPanel.hidden=false;const hasAor=!!pos?.aor?.hasAor,doorText=pos.doorResponsibility||"NA",restText=pos.rest||"NA",serviceCabins=(pos.service?.cabin||[]).map(expandAcronym).join(" · ")||"NA";let demo=`<ul><li>Position: NA</li><li>Points out: NA</li></ul>`;if(pos.demo){const p=pos.demo.position==null?"NA":pos.demo.position,pts=pos.demo.pointsOut&&pos.demo.pointsOut.length?pos.demo.pointsOut.join(", "):"NA";demo=`<ul><li>Position: ${esc(p)}</li><li>Points out: ${esc(pts)}</li></ul>`}positionContent.innerHTML=`<div class="title-row"><div><h3 class="position-name">${esc(positionHeading)}</h3><div class="subtle">${esc(pos.seating?.full||"NA")}</div></div><div class="badge">${hasAor?"AOR assigned":"No AOR"}</div></div><div class="pill-row"><div class="pill">Door: ${esc(doorText)}</div><div class="pill">Rest: ${esc(restText)}</div><div class="pill">Cabin: ${esc(serviceCabins)}</div></div><div class="section"><h3>Service Delivery</h3>${formatServiceDelivery(pos)}</div><div class="section"><h3>Safety Demo</h3>${demo}</div><div class="section"><h3>Area of Responsibility (AOR)</h3>${hasAor?formatBullets(pos.aor.area):"<p>NA</p>"}</div><div class="section"><h3>Additional Responsibilities</h3>${pos.additionalResponsibilities?.length?`<ul>${pos.additionalResponsibilities.map(item=>`<li>${esc(item)}</li>`).join("")}</ul>`:`<p>NA</p>`}</div><div class="section"><h3>Pre-Flight SEP Equipment Checks</h3><div class="chips">${(pos.equipmentChecks||[]).length?(pos.equipmentChecks||[]).map(item=>{const fullName=globalThis.EQUIPMENT?.[item.code]||item.code,locationName=["RK","RESTRAINT"].includes(String(item.code).toUpperCase())?"":locationTypeLabel(item.locationType),qty=item.qty&&item.qty>1?`<span class="qty">${item.qty}</span>`:"";return `<button type="button" class="equipment-chip ${esc(item.locationType||"area")}" onclick="window.__toggleEquipmentChip(this)" aria-expanded="false">${qty}<span class="code">${esc(item.code)}</span><span class="full-name">— ${esc(fullName)}</span>${locationName?`<span class="location-name">· ${esc(locationName)}</span>`:""}</button>`}).join(""):`<span>NA</span>`}</div></div>`;setAorOverlay(pos);setDemoMarker(pos);updatePositionButtons()}
+function showAllPositionsList(){if(!STATE.activeData)return;STATE.activePosition=null;positionPanel.hidden=true;setAorOverlay(null);setDemoMarker(null);updatePositionButtons()}
+ async function selectAircraft(code,displayLabel=null,deck=null,registration=null){if(code==="78Z"&&!registration){const matches=Object.values(globalThis.AIRCRAFT_REGISTRATIONS||{}).filter(item=>item.airfile===code);if(matches.length===1)registration=matches[0].registration}document.getElementById("aorMappingNotice").hidden=true;genericAircraftNotice.hidden=!!registration||code==="38T";genericAircraftNotice.textContent=genericAircraftNotice.hidden?"":`Viewing generic ${code} information. Input a registration to view specific aircraft information.`;setRegistrationExample(code);
 const baseMeta=globalThis.AIRCRAFT[code];let meta=baseMeta?(displayLabel?{...baseMeta,selectorLabel:displayLabel,selectorSubLabel:`${displayLabel} · ${baseMeta.fullName}`}:baseMeta):{code,selectorLabel:displayLabel||code,selectorSubLabel:`${displayLabel||code} · Details pending`,fullName:`B787 (${code})`,configName:"Configuration pending",manufacturer:"Boeing",classes:[],includesRestFacilities:null,dataPath:`data/aircraft/${code}.js`};
 if(deck)meta={...meta,deck,selectorSubLabel:`${meta.selectorSubLabel} · ${deck==="MD"?"Main Deck":"Upper Deck"}`};
 STATE.activeCode=code;STATE.activeDeck=deck;STATE.activeSelectorLabel=deck?`${code} ${deck}`:meta.selectorLabel||code;STATE.activeMeta=meta;STATE.activeData=null;STATE.activePosition=null;updateButtons();
 if(code==="38T"){
+ setAorMappingNotice(true);
  document.querySelector(".briefing-shell").classList.add("has-aircraft");document.querySelector(".hero-copy").hidden=false;document.querySelector(".layout").hidden=true;registrationLookup.hidden=false;registrationInput.value=registration||"";
  pageTitle.textContent="MyAircraft";pageIntro.textContent="The 38T aircraft layout and briefing details are coming soon.";aircraftHeaderTitle.textContent="38T · A380-841";aircraftHeaderSub.textContent="Coming Soon!";selectorSummary.textContent="Detailed 38T briefing information will be added later.";if(registration)document.getElementById("registrationMessage").textContent=`G-${registration} identified · 38T briefing coming soon.`;syncUrl(code);return;
 }
 setLoading(meta,registration);try{const data=await loadDataset(code,deck);STATE.activeData=data;syncUrl(code);renderAircraft(meta,data);if(registration)document.getElementById("registrationMessage").textContent=`G-${registration} selected.`}catch(err){syncUrl(code);renderMissing(meta,err)}
 }
 window.__toggleEquipmentChip=function(button){const expanded=button.classList.toggle("expanded");button.setAttribute("aria-expanded",expanded?"true":"false")};window.__openPosition=function(number){setActivePosition(number);document.querySelector(".position-panel")?.scrollIntoView({behavior:"smooth",block:"start"})};
-    registrationInput.addEventListener("input",()=>{const value=registrationInput.value.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,4);registrationInput.value=value;const message=document.getElementById("registrationMessage");message.classList.remove("error");if(value.length===4){const record=globalThis.getAircraftByRegistration?.(value);if(record){if(record.airfile==="38A"){returnToBriefingStart();registrationInput.value=record.registration;message.textContent=`G-${record.registration} found · choose the deck to continue.`;renderDeckOptions("38A")}else{message.textContent=`Opening ${record.aircraft?.fullName||record.airfile} briefing…`;selectAircraft(record.airfile,null,null,record.registration)}return}else{message.textContent="Registration not found in the fleet data.";message.classList.add("error")}}else{message.textContent="Enter the last four characters to open the aircraft briefing."}if(STATE.activeMeta){renderAircraftSummary(STATE.activeMeta,STATE.activeData);updateSummaryStats(STATE.activeMeta,STATE.activeData)}});
+    registrationInput.addEventListener("input",()=>{const value=registrationInput.value.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,4);registrationInput.value=value;const message=document.getElementById("registrationMessage");message.classList.remove("error");if(value.length===4){const record=globalThis.getAircraftByRegistration?.(value);if(record){if(record.airfile==="38A"){returnToBriefingStart();registrationInput.value=record.registration;message.textContent=`G-${record.registration} found · choose the deck to continue.`;renderDeckOptions("38A")}else{message.textContent=`Opening ${record.aircraft?.fullName||record.airfile} briefing…`;selectAircraft(record.airfile,null,null,record.registration)}return}else{message.textContent="Registration not found in the fleet data.";message.classList.add("error")}}else{message.textContent=""}if(STATE.activeMeta){renderAircraftSummary(STATE.activeMeta,STATE.activeData);updateSummaryStats(STATE.activeMeta,STATE.activeData)}});
  renderFamilyMenu();document.addEventListener("click",event=>{if(!STATE.activePosition)return;if(event.target.closest(".position-hotspot,.seat-btn,button,a,input,select,textarea,label"))return;if(event.target!==positionContent&&event.target.closest("#positionContent"))return;showAllPositionsList()})}
 document.addEventListener("DOMContentLoaded",boot);
 
   </script>
-  <script src="../assets/js/fbp-shared.js"></script>
-  <script src="../assets/js/fbp-nav.js"></script>
+
+  <script src="../assets/js/fbp-nav.js?v=16"></script>
   <script>
     document.querySelector(".fbp-shell").prepend(FBP.createNavigation("myAircraft"));
   </script>

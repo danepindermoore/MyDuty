@@ -1,6 +1,6 @@
 /*
 =========================================================
-Flight Briefing Pack
+MyDuty
 Shared Navigation
 Version: 2.0.0
 =========================================================
@@ -21,7 +21,7 @@ Responsibilities
     // Navigation Items
     //-----------------------------------------------------
 
-const IS_FEATURE_PAGE = /\/(MyBriefing|MyAircraft|MyRoster|MyDocuments|MyExams)(\/|$)/i.test(
+const IS_FEATURE_PAGE = /\/(MyBriefing|MyBriefingPresentation|MyAircraft|MyRoster|MyDocuments|MyExams|ImportantDates)(\/|$)/i.test(
     decodeURIComponent(location.pathname)
 );
 
@@ -35,6 +35,7 @@ const NAV_ITEMS = [
         href: BASE + "index.html"
     },
 
+
     {
         id: "myAircraft",
         text: "MyAircraft",
@@ -44,14 +45,23 @@ const NAV_ITEMS = [
     {
         id: "myBriefing",
         text: "MyBriefing",
-        href: BASE + "MyBriefing/index.html",
-        adminOnly: true
+        href: BASE + "MyBriefing/index.html"
     },
 
+    {
+        id: "myAsby",
+        text: "MyASBY",
+        href: BASE + "MyDocuments/report-times.html"
+    },
     {
         id: "documents",
         text: "MyDocuments",
         href: BASE + "MyDocuments/index.html"
+    },
+    {
+        id: "importantDates",
+        text: "MyCalendar",
+        href: BASE + "ImportantDates/index.html"
     },
     {
         id: "myRoster",
@@ -80,6 +90,7 @@ const NAV_ITEMS = [
         const nav = document.createElement("nav");
 
         nav.className = "fbp-subnav";
+        nav.setAttribute("aria-label", "Main navigation");
 
         visibleNavigationItems().forEach(item => {
 
@@ -88,6 +99,7 @@ const NAV_ITEMS = [
             link.href = item.href;
 
             link.textContent = item.text;
+            link.dataset.tool = item.id;
 
             if (item.inProgress) {
 
@@ -98,6 +110,7 @@ const NAV_ITEMS = [
             if (item.id === activePage) {
 
                 link.classList.add("active");
+                link.setAttribute("aria-current", "location");
 
             }
 

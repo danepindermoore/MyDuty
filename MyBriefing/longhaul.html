@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script src="../assets/js/fbp-access.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="Longhaul FDP calculator." />
-  <title>Longhaul FDP</title>
+  <title>Longhaul FDP | MyDuty</title>
+  <meta name="theme-color" content="#071b3d">
+  <meta name="application-name" content="MyDuty">
+  <meta name="apple-mobile-web-app-title" content="MyDuty">
 
-  <link rel="icon" href="../favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
-  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/css/fbp-shared.css">
+  <link rel="icon" href="../favicon.ico?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=2">
+  <link rel="stylesheet" href="../assets/css/fbp-shared.css?v=7">
 
   <script src="../data/ba-destinations.js"></script>
   <script src="../data/ba-longhaul-flights.js"></script>
@@ -109,20 +111,47 @@
       flex-direction: column;
       align-items: flex-end;
     }
+    @media (max-width: 560px) {
+      .fbp-hero .fbp-topbar {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 72px;
+        gap: 8px;
+        padding-right: 0;
+      }
+      .fbp-hero .fbp-toolbar {
+        display: contents;
+      }
+      .fbp-hero .fbp-title {
+        font-size: clamp(1.5rem, calc(15vw - 22px), 2.2rem);
+      }
+      .fbp-hero .fbp-feedback-button {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+      }
+      .fbp-hero .fdp-back-button {
+        grid-column: 1;
+        grid-row: 2;
+        width: fit-content;
+        max-width: 100%;
+        min-height: 44px;
+        padding: 8px 10px;
+        font-size: .875rem;
+      }
+    }
 </style>
+  <script src="../assets/js/fbp-shared.js?v=7"></script>
 </head>
 <body class="fbp-theme">
   <main class="fbp-shell app-wrap">
     <section class="fbp-hero">
       <div class="fbp-aircraft-bg" aria-hidden="true"><svg viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg"><g opacity="0.9" transform="translate(390 74) scale(1.12)"><path d="M566.5 95.5C550.4 96.5 508.9 97.8 456 99.8L337 178.5H283L359 99.2C307.4 101.3 247.4 104.2 184 107.6L117 156H74L122.5 108.8C74.1 111.5 34.3 114.2 11.8 116.5C4.7 117.2 0 123.5 0 130.6C0 137.8 5 144.1 12.1 144.8C34.8 147.1 74.7 149.7 122.7 152.4L74 199H117L184.6 153.5C248.3 156.9 308.3 159.9 359.7 162L283 239.5H337L456.3 161.4C509.2 163.4 550.5 164.8 566.5 165.8C582.1 166.8 595 154.6 595 139.1V122.2C595 106.7 582 94.5 566.5 95.5Z" fill="currentColor"/></g></svg></div>
       <div class="fbp-topbar">
-        <div>
+        <div class="fbp-page-heading">
           <h1 class="fbp-title">Longhaul FDP</h1>
-          <p class="fbp-subtitle">Use this version for longhaul operations</p>
         </div>
         <div class="fbp-toolbar">
           <a class="fbp-button fbp-feedback-button" href="mailto:u155573@ba.com?subject=Feedback%20for%20MyBriefing"><span class="feedback-label"><span>MyBriefing</span><span>Feedback</span></span><span class="feedback-arrow" aria-hidden="true">↗</span></a>
-          <a class="fbp-button" href="../MyBriefing/">Back to MyBriefing</a>
+          <a class="fbp-button fdp-back-button" href="../MyBriefing/">Back to MyBriefing</a>
         </div>
       </div>
     </section>
@@ -911,7 +940,7 @@ const airportList = typeof baDestinations !== "undefined" ? baDestinations : [];
       ].join('\r\n');
             const aircraftLabel=ids.aircraftType.selectedOptions[0]?.text||ids.aircraftType.value;
       const callerPosition=/\b(?:78E|781|351|77T|77S|77M|77L)\b|777\s*[- ]?\s*200/i.test(aircraftLabel)?'5':/\b(?:78N|789)\b/i.test(aircraftLabel)?'9':/\b(?:77H|38A)\b/i.test(aircraftLabel)?'7':'';
-      window.fbpBriefingHandoff=canBuildBriefing(from) ? {flightDate:ids.flightDate.value,flightNumber:ids.flightNumber.value.trim().toUpperCase(),departure:normalizeCode(ids.from.value),destination:normalizeCode(ids.to.value),aircraft:aircraftLabel,registration:ids.aircraftReg.value.trim().toUpperCase(),sccm:ids.sccm.value.trim(),asccm:ids.asccm.value.trim(),captainName:ids.captainName.value.trim(),firstOfficerNames:ids.firstOfficerNames.value.trim(),flightTime:fmtDuration(activeFlightTime),callerPosition,briefingFinish:shiftClock(reportClock,20),arrivalAtAircraft:shiftClock(departureClock,-50),doorsClosed:shiftClock(departureClock,-5),pickupTime,wakeUpTime,minRest:legalMinimumRestMinutes>0?legalMinimumRest:'NA',rest:restResult.value==='Not Required'?'NA':restResult.value,restLabel:restResult.label,restNote:restResult.note,maxFdp:effectiveMaxFdp,latestOnChocks:fmtClockWithZ(latestOnChocksUtcMs),latestOnChocksLocal:utcMsToLocalHHMM(latestOnChocksUtcMs,arrAirport.timeZone)} : null;
+      window.fbpBriefingHandoff=canBuildBriefing(from) ? {flightDate:ids.flightDate.value,flightNumber:ids.flightNumber.value.trim().toUpperCase(),departure:normalizeCode(ids.from.value),destination:normalizeCode(ids.to.value),departureTimeUtc:new Date(activeDepartureUtcMs).toISOString(),arrivalTimeUtc:new Date(etaUtcMs).toISOString(),aircraft:aircraftLabel,registration:ids.aircraftReg.value.trim().toUpperCase(),sccm:ids.sccm.value.trim(),asccm:ids.asccm.value.trim(),captainName:ids.captainName.value.trim(),firstOfficerNames:ids.firstOfficerNames.value.trim(),flightTime:fmtDuration(activeFlightTime),callerPosition,briefingFinish:shiftClock(reportClock,20),arrivalAtAircraft:shiftClock(departureClock,-50),doorsClosed:shiftClock(departureClock,-5),pickupTime,wakeUpTime,minRest:legalMinimumRestMinutes>0?legalMinimumRest:'NA',rest:restResult.value==='Not Required'?'NA':restResult.value,restLabel:restResult.label,restNote:restResult.note,maxFdp:effectiveMaxFdp,latestOnChocks:fmtClockWithZ(latestOnChocksUtcMs),latestOnChocksLocal:utcMsToLocalHHMM(latestOnChocksUtcMs,arrAirport.timeZone)} : null;
       document.getElementById('buildBriefingBtn').hidden=!window.fbpBriefingHandoff;
       ids.emailResultsRow.hidden=false;
       ids.standbyCalcRow.hidden=from!=='LHR';
@@ -1029,8 +1058,8 @@ const airportList = typeof baDestinations !== "undefined" ? baDestinations : [];
     ids.resultsBox1.innerHTML=''; ids.resultsBox2.innerHTML=''; ids.resultsBox3.innerHTML='';
   </script>
 
-  <script src="../assets/js/fbp-shared.js"></script>
-  <script src="../assets/js/fbp-nav.js"></script>
+
+  <script src="../assets/js/fbp-nav.js?v=16"></script>
   <script>
     document.querySelector(".fbp-shell").prepend(FBP.createNavigation("myBriefing"));
   </script>

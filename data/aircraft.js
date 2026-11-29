@@ -81,10 +81,6 @@ globalThis.AIRCRAFT["38A"] = {
       "location": "M5L"
     },
     {
-      "code": "RESTRAINT",
-      "location": "M2L, UD AFT Galley"
-    },
-    {
       "code": "FE",
       "location": "MD = All RHDs, UD = RH Crew Seats"
     },
@@ -211,10 +207,6 @@ globalThis.AIRCRAFT["351"] = {
       "location": "D2R"
     },
     {
-      "code": "RESTRAINT",
-      "location": "AFT Galley"
-    },
-    {
       "code": "FE",
       "location": "All RHDs, D4L"
     },
@@ -237,7 +229,7 @@ globalThis.AIRCRAFT["78E"] = {
   "airfile": "78E",
   "haul": "longhaul",
   "fullName": "B787-8",
-  "shortName": "B787",
+  "shortName": "B787-8",
   "family": "B787",
   "variant": "B787-8",
   "manufacturer": "Boeing",
@@ -296,10 +288,6 @@ globalThis.AIRCRAFT["78E"] = {
       "location": "D2R"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D2L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -322,7 +310,7 @@ globalThis.AIRCRAFT["78N"] = {
   "airfile": "78N",
   "haul": "longhaul",
   "fullName": "B787-9",
-  "shortName": "B787",
+  "shortName": "B787-9",
   "family": "B787",
   "variant": "B787-9",
   "manufacturer": "Boeing",
@@ -384,10 +372,6 @@ globalThis.AIRCRAFT["78N"] = {
       "location": "D2R"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D2L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -410,7 +394,7 @@ globalThis.AIRCRAFT["789"] = {
   "airfile": "789",
   "haul": "longhaul",
   "fullName": "B787-9",
-  "shortName": "B787",
+  "shortName": "B787-9",
   "family": "B787",
   "variant": "B787-9",
   "manufacturer": "Boeing",
@@ -472,10 +456,6 @@ globalThis.AIRCRAFT["789"] = {
       "location": "D2R"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D2L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -498,7 +478,7 @@ globalThis.AIRCRAFT["781"] = {
   "airfile": "781",
   "haul": "longhaul",
   "fullName": "B787-10",
-  "shortName": "B787",
+  "shortName": "B787-10",
   "family": "B787",
   "variant": "B787-10",
   "manufacturer": "Boeing",
@@ -552,10 +532,6 @@ globalThis.AIRCRAFT["781"] = {
       "location": "D2R"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D2L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -578,7 +554,7 @@ globalThis.AIRCRAFT["78Z"] = {
   "airfile": "78Z",
   "haul": "longhaul",
   "fullName": "B787-10",
-  "shortName": "B787",
+  "shortName": "B787-10",
   "family": "B787",
   "variant": "B787-10",
   "manufacturer": "Boeing",
@@ -639,10 +615,6 @@ globalThis.AIRCRAFT["78Z"] = {
       "location": "D2R"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D2L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -665,7 +637,7 @@ globalThis.AIRCRAFT["77M"] = {
   "airfile": "77M",
   "haul": "longhaul",
   "fullName": "B777-236B",
-  "shortName": "B777",
+  "shortName": "B777-200",
   "family": "B777",
   "variant": "B777-236B",
   "manufacturer": "Boeing",
@@ -725,10 +697,6 @@ globalThis.AIRCRAFT["77M"] = {
       "location": "D1L"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D1L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -751,7 +719,7 @@ globalThis.AIRCRAFT["77L"] = {
   "airfile": "77L",
   "haul": "longhaul",
   "fullName": "B777-236 (ER)",
-  "shortName": "B777",
+  "shortName": "B777-200",
   "family": "B777",
   "variant": "B777-236 (ER)",
   "manufacturer": "Boeing",
@@ -817,10 +785,6 @@ globalThis.AIRCRAFT["77L"] = {
       "location": "D1L"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D1L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -843,7 +807,7 @@ globalThis.AIRCRAFT["77H"] = {
   "airfile": "77H",
   "haul": "longhaul",
   "fullName": "B777-336 (ER)",
-  "shortName": "B777",
+  "shortName": "B777-300",
   "family": "B777",
   "variant": "B777-336 (ER)",
   "manufacturer": "Boeing",
@@ -920,10 +884,6 @@ globalThis.AIRCRAFT["77H"] = {
       "location": "D1L"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D1L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -946,7 +906,7 @@ globalThis.AIRCRAFT["77T"] = {
   "airfile": "77T",
   "haul": "longhaul",
   "fullName": "B777-236B",
-  "shortName": "B777",
+  "shortName": "B777-200",
   "family": "B777",
   "variant": "B777-236B",
   "manufacturer": "Boeing",
@@ -1009,10 +969,6 @@ globalThis.AIRCRAFT["77T"] = {
       "location": "D1L"
     },
     {
-      "code": "RESTRAINT",
-      "location": "D1L"
-    },
-    {
       "code": "FE",
       "location": "All RHDs"
     },
@@ -1035,7 +991,7 @@ globalThis.AIRCRAFT["77S"] = {
   "airfile": "77S",
   "haul": "longhaul",
   "fullName": "B777-236 (ER)",
-  "shortName": "B777",
+  "shortName": "B777-200",
   "family": "B777",
   "variant": "B777-236 (ER)",
   "manufacturer": "Boeing",
@@ -1098,10 +1054,6 @@ globalThis.AIRCRAFT["77S"] = {
     },
     {
       "code": "RES",
-      "location": "D1L"
-    },
-    {
-      "code": "RESTRAINT",
       "location": "D1L"
     },
     {
@@ -1175,19 +1127,15 @@ globalThis.AIRCRAFT["32R"] = {
   "emergencyEquipmentSummary": [
     {
       "code": "AED",
-      "location": "AFT Overhead Locker ABC"
+      "location": "AFT Overhead Locker on aircraft-left"
     },
     {
       "code": "M5",
-      "location": "AFT Overhead Locker ABC"
+      "location": "AFT Overhead Locker on aircraft-left"
     },
     {
       "code": "RES",
-      "location": "AFT Overhead Locker ABC"
-    },
-    {
-      "code": "RESTRAINT",
-      "location": "FWD Galley Cupboard"
+      "location": "AFT Overhead Locker on aircraft-left"
     },
     {
       "code": "FE",
@@ -1230,19 +1178,15 @@ globalThis.AIRCRAFT["32H"] = {
   "emergencyEquipmentSummary": [
     {
       "code": "AED",
-      "location": "AFT Overhead Locker ABC"
+      "location": "AFT Overhead Locker on aircraft-left"
     },
     {
       "code": "M5",
-      "location": "AFT Overhead Locker ABC"
+      "location": "AFT Overhead Locker on aircraft-left"
     },
     {
       "code": "RES",
-      "location": "AFT Overhead Locker ABC"
-    },
-    {
-      "code": "RESTRAINT",
-      "location": "FWD Galley Cupboard"
+      "location": "AFT Overhead Locker on aircraft-left"
     },
     {
       "code": "FE",
@@ -1326,10 +1270,6 @@ globalThis.AIRCRAFT["319"] = {
       "location": "AFT Wardrobe"
     },
     {
-      "code": "RESTRAINT",
-      "location": "FWD Overhead Locker DEF"
-    },
-    {
       "code": "FE",
       "location": "x1 FWD Crew Seat, x1 No 3 Crew Seat, x1 No 5 Crew Seat"
     },
@@ -1370,23 +1310,19 @@ globalThis.AIRCRAFT["31C"] = {
   "emergencyEquipmentSummary": [
     {
       "code": "AED",
-      "location": "AFT Overhead Locker DEF"
+      "location": "AFT Overhead Locker on aircraft-right"
     },
     {
       "code": "M5",
-      "location": "AFT Overhead Locker ABC"
+      "location": "AFT Overhead Locker on aircraft-left"
     },
     {
       "code": "RES",
-      "location": "AFT Overhead Locker ABC"
-    },
-    {
-      "code": "RESTRAINT",
-      "location": "FWD Overhead Locker DEF"
+      "location": "AFT Overhead Locker on aircraft-left"
     },
     {
       "code": "FE",
-      "location": "x1 FWD Crew Seat, x1 AFT Dogbox ABC, x1 No 3 Crew Seat"
+      "location": "x1 FWD Crew Seat, x1 AFT Dogbox on aircraft-left, x1 No 3 Crew Seat"
     },
     {
       "code": "WEX",
