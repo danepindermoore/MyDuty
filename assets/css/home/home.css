@@ -129,3 +129,25 @@ body.fbp-theme .tool-card:hover { transform: translateY(-3px); border-color: rgb
   body.fbp-theme .tool-card-toggle:focus-visible { outline: 2px solid var(--brand-sky); outline-offset: -4px; }
   .tool-card.description-expanded .tool-card-description { display: block; }
 }
+
+/* Small, shared homepage visit counts supplied by GoatCounter. */
+.home-visit-stats {
+  margin: 28px 0 0;
+  padding: 20px 12px 4px;
+  border-top: 1px solid rgba(170, 200, 225, .24);
+  text-align: center;
+}
+.home-visit-heading {
+  margin: 0 0 12px;
+  color: #9bc6e0;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.home-visit-numbers { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 36px; margin: 0; }
+.home-visit-numbers > div { display: flex; align-items: baseline; gap: 10px; }
+.home-visit-numbers dt { color: #d0deea; font-size: .9rem; }
+.home-visit-numbers dt span { font-size: .7rem; color: #9bc6e0; }
+.home-visit-numbers dd { margin: 0; color: #fff; font-size: 1.35rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.home-visit-note { margin: 10px 0 0; color: #9eb3c7; font-size: .7rem; line-height: 1.5; }
