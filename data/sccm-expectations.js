@@ -9,7 +9,8 @@ window.FBP_SCCM_EXPECTATION_PROFILES = {
       "Close Club World credenza lids and overhead lockers for boarding",
       "Wine poured in cabin in CW",
       "Name badges on outerwear at all times",
-      "Personal PED use"
+      "Personal PED use",
+      "Galley Noise"
     ],
     whatsappUrl: "https://chat.whatsapp.com/HApLNVTjea40gOqFXCjxq5"
   }
