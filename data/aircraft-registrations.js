@@ -1158,7 +1158,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "baseSection": "Main fleet",
     "airfile": "78E",
     "shortName": "B787-8",
-    "wifiType": "None",
+    "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
       {
@@ -3867,7 +3867,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "baseSection": "Main fleet",
     "airfile": "77H",
     "shortName": "B777-300",
-    "wifiType": "BA-WiFi (Free Messaging)",
+    "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
       {
@@ -3972,7 +3972,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "baseSection": "Main fleet",
     "airfile": "77H",
     "shortName": "B777-300",
-    "wifiType": "BA-WiFi (Free Messaging)",
+    "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
       {
@@ -4007,7 +4007,7 @@ globalThis.AIRCRAFT_REGISTRATIONS = Object.freeze({
     "baseSection": "Main fleet",
     "airfile": "77H",
     "shortName": "B777-300",
-    "wifiType": "BA-WiFi (Free Messaging)",
+    "wifiType": "Starlink",
     "livery": "Standard",
     "sepEquipment": [
       {
