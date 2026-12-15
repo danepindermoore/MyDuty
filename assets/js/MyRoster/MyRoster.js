@@ -71,7 +71,8 @@
       filteredEvents: [],
       lastExportedEvents: [],
       importHistory: loadImportHistory(),
-      dayBlocks: []
+      dayBlocks: [],
+      diagnostics: null
     };
 
     const els = {
@@ -87,10 +88,11 @@
       downloadBtn: document.getElementById("downloadBtn"),
       clearHistoryBtn: document.getElementById("clearHistoryBtn"),
       previewBody: document.getElementById("previewBody"),
+      diagnosticsSection: document.getElementById("diagnosticsSection"),
+      diagnosticsText: document.getElementById("diagnosticsText"),
+      copyDiagnosticsBtn: document.getElementById("copyDiagnosticsBtn"),
       searchBox: document.getElementById("searchBox"),
       typeFilter: document.getElementById("typeFilter"),
-      debugRawText: document.getElementById("debugRawText"),
-      debugBlocks: document.getElementById("debugBlocks"),
       contractType: document.getElementById("contractType"),
       firstPTDate: document.getElementById("firstPTDate"),
       futureDutiesContainer: document.getElementById("futureDutiesContainer"),
@@ -180,7 +182,7 @@ els.pastedRosterText.addEventListener("change", () => {
     updateStats();
     renderPreview();
     refreshExportButtons();
-    processRosterText(pastedText);
+    processRosterText(pastedText, "Crewlink");
 });
 
 els.pastedRosterText.addEventListener("paste", () => {
@@ -202,6 +204,7 @@ els.downloadBtn.addEventListener(
 );
 
 els.clearHistoryBtn.addEventListener("click", clearImportHistory);
+els.copyDiagnosticsBtn.addEventListener("click", copyDiagnosticsToClipboard);
 
     els.addFutureDutyBtn.addEventListener(
         "click",
@@ -815,6 +818,103 @@ function openCrewlink() {
       els.statusBox.textContent = message;
     }
 
+    function createParserDiagnostics(inputType) {
+      return {
+        inputType,
+        stage: "Starting",
+        pdfPageCount: null,
+        extractedTextCharacters: 0,
+        normalizedTextCharacters: 0,
+        rosterYear: null,
+        rosterYearSource: null,
+        dayBlockCount: 0,
+        recognizedDateBlockCount: 0,
+        unrecognizedBlockCount: 0,
+        sampleDateBlocks: [],
+        parsedEventCount: 0,
+        parsedEventCounts: {},
+        finalEventCount: 0,
+        generatedEventCount: 0,
+        error: null
+      };
+    }
+
+    function showDiagnostics(forceShow) {
+      if (!forceShow || !state.diagnostics) {
+        els.diagnosticsSection.hidden = true;
+        return;
+      }
+
+      els.diagnosticsText.value = JSON.stringify({
+        generatedAt: new Date().toISOString(),
+        ...state.diagnostics
+      }, null, 2);
+      els.diagnosticsSection.hidden = false;
+    }
+
+    function summarizeDayBlocks(blocks) {
+      const dateBlockPattern = /^(MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})\b(.*)$/i;
+      const recognized = blocks.map(block => ({ block, match: block.match(dateBlockPattern) }))
+        .filter(item => item.match);
+
+      return {
+        recognizedCount: recognized.length,
+        samples: recognized.slice(0, 8).map(({ match }) => {
+          const body = match[4] || "";
+          return {
+            label: `${match[1].toUpperCase()} ${match[2]} ${match[3].toUpperCase()}`,
+            hasFlightPattern: /\d{4}\s+BA\d{1,4}\s+[A-Z]{3}\s+[A-Z]{3}\s+\d{4}/i.test(body),
+            hasTimedDutyPattern: /\d{4}\s+\d{4}\s+Local Time\s+[A-Z]{3}/i.test(body),
+            hasReportTime: /\bReport at\s+\d{4}\b/i.test(body),
+            hasClearTime: /\bClear at\s+\d{4}\b/i.test(body),
+            hasAllDayText: /\b(?:OFF|SDO|NOP|NON OP|PT TIME|ANNUAL LEAVE)\b/i.test(body)
+          };
+        })
+      };
+    }
+
+    function getEventTypeCounts(events) {
+      return events.reduce((counts, event) => {
+        counts[event.type] = (counts[event.type] || 0) + 1;
+        return counts;
+      }, {});
+    }
+
+    async function copyDiagnosticsToClipboard() {
+      const report = els.diagnosticsText.value;
+      if (!report) {
+        setStatus("No diagnostic report is available to copy.", "warn");
+        return;
+      }
+
+      let clipboardError = "";
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(report);
+          setStatus("Sanitized diagnostics copied to the clipboard.", "ok");
+          return;
+        }
+      } catch (error) {
+        clipboardError = error.message || String(error);
+      }
+
+      els.diagnosticsText.focus();
+      els.diagnosticsText.select();
+      try {
+        if (document.execCommand && document.execCommand("copy")) {
+          setStatus("Sanitized diagnostics copied to the clipboard.", "ok");
+          return;
+        }
+      } catch (error) {
+        clipboardError = [clipboardError, error.message || String(error)].filter(Boolean).join("; ");
+      }
+
+      setStatus(
+        `Could not copy diagnostics automatically. The report is selected for manual copying.${clipboardError ? ` ${clipboardError}` : ""}`,
+        "err"
+      );
+    }
+
     function refreshEventsFromInputs() {
       if (els.pdfFile.files[0] || els.pastedRosterText.value.trim()) {
         state.events = [];
@@ -829,14 +929,50 @@ function openCrewlink() {
     }
 
     function preparePlanningEvents() {
-      state.events = removeDuplicateGeneratedEvents([
-        ...generateFuturePTEvents([]),
-        ...generateFutureDutyEvents()
-      ]).sort(compareEvents);
+      const hasPlanningInput = Boolean(
+        els.firstPTDate.value ||
+        document.querySelector(".future-duty-card")
+      );
+      try {
+        state.events = removeDuplicateGeneratedEvents([
+          ...generateFuturePTEvents([]),
+          ...generateFutureDutyEvents()
+        ]).sort(compareEvents);
+      } catch (error) {
+        state.events = [];
+        state.diagnostics = {
+          ...createParserDiagnostics("Planning"),
+          stage: "Planning event generation",
+          contractType: els.contractType.value,
+          partTimeStartDateProvided: Boolean(els.firstPTDate.value),
+          error: error.message || String(error)
+        };
+        updateStats();
+        renderPreview();
+        refreshExportButtons();
+        showDiagnostics(true);
+        setStatus(`Planning events could not be generated: ${state.diagnostics.error}`, "err");
+        return;
+      }
+
       state.dayBlocks = [];
       updateStats();
       renderPreview();
       refreshExportButtons();
+      if (hasPlanningInput && state.events.length === 0) {
+        state.diagnostics = {
+          ...createParserDiagnostics("Planning"),
+          stage: "Planning event generation",
+          contractType: els.contractType.value,
+          partTimeStartDateProvided: Boolean(els.firstPTDate.value),
+          futureDutyCount: document.querySelectorAll(".future-duty-card").length,
+          finalEventCount: 0,
+          error: "Planning inputs were present, but no events were generated."
+        };
+        showDiagnostics(true);
+      } else {
+        showDiagnostics(false);
+      }
     }
 
     async function handleParseClick() {
@@ -847,7 +983,7 @@ function openCrewlink() {
 
     if (pastedText) {
 
-        processRosterText(pastedText);
+        processRosterText(pastedText, "Crewlink");
 
         return;
 
@@ -856,6 +992,9 @@ function openCrewlink() {
     // PDF uploaded
 
     if (file) {
+
+        state.diagnostics = createParserDiagnostics("PDF");
+        state.diagnostics.stage = "PDF text extraction";
 
         try {
 
@@ -866,12 +1005,15 @@ function openCrewlink() {
             const rawText =
                 await extractRawTextFromPDF(file);
 
-            processRosterText(rawText);
+            processRosterText(rawText, "PDF");
 
         } catch (err) {
 
             console.error(err);
 
+            state.diagnostics.stage = "PDF text extraction";
+            state.diagnostics.error = err?.message || String(err);
+            showDiagnostics(true);
             setStatus(
                 "Something went wrong while parsing the PDF.\n\n" +
                 (err?.message || String(err)),
@@ -1069,33 +1211,62 @@ function generateFuturePTEvents(rosterEvents) {
 
 }
 
-    function processRosterText(rawText) {
+    function processRosterText(rawText, inputType = "Roster text") {
+      const diagnostics = state.diagnostics?.inputType === inputType
+        ? state.diagnostics
+        : createParserDiagnostics(inputType);
+      state.diagnostics = diagnostics;
+      diagnostics.stage = "Roster text normalization";
+      diagnostics.extractedTextCharacters = String(rawText || "").length;
+
       const cleanedText = normalizePdfText(rawText);
       const year = extractRosterYear(cleanedText);
 
       state.rawText = cleanedText;
       state.rosterYear = year;
       state.dayBlocks = splitIntoDayBlocks(cleanedText);
+      const blockSummary = summarizeDayBlocks(state.dayBlocks);
 
-      els.debugRawText.value = cleanedText;
-      els.debugBlocks.value = state.dayBlocks.map((b, i) => `--- BLOCK ${i + 1} ---\n${b}`).join("\n\n");
+      diagnostics.normalizedTextCharacters = cleanedText.length;
+      diagnostics.rosterYear = year;
+      diagnostics.rosterYearSource = /Roster for .*?\d{1,2}\s+[A-Z]{3}\s+\d{2,4}\s+onwards/i.test(cleanedText)
+        ? "published roster header"
+        : /\b\d{2,4}\s+onwards\b/i.test(cleanedText)
+          ? "year token"
+          : "current-date fallback";
+      diagnostics.dayBlockCount = state.dayBlocks.length;
+      diagnostics.recognizedDateBlockCount = blockSummary.recognizedCount;
+      diagnostics.unrecognizedBlockCount = state.dayBlocks.length - blockSummary.recognizedCount;
+      diagnostics.sampleDateBlocks = blockSummary.samples;
 
       if (!year) {
-        setStatus("I couldn't detect the roster year from the roster text. Check the roster text and try again.", "err");
-        return;
-      }
-
-      let parsed;
-      try {
-        parsed = parseRosterBlocks(state.dayBlocks, year);
-      } catch (error) {
+        diagnostics.stage = "Roster year detection";
+        diagnostics.error = "No roster year could be determined.";
         state.events = [];
         updateStats();
         renderPreview();
         refreshExportButtons();
+        showDiagnostics(true);
+        setStatus("I couldn't detect the roster year from the roster text. Check the roster text and try again.", "err");
+        return;
+      }
+
+      diagnostics.stage = "Roster event parsing";
+      let parsed;
+      try {
+        parsed = parseRosterBlocks(state.dayBlocks, year);
+      } catch (error) {
+        diagnostics.error = error.message || String(error);
+        state.events = [];
+        updateStats();
+        renderPreview();
+        refreshExportButtons();
+        showDiagnostics(true);
         setStatus(`Roster date validation failed: ${error.message}`, "err");
         return;
       }
+      diagnostics.parsedEventCount = parsed.length;
+      diagnostics.parsedEventCounts = getEventTypeCounts(parsed);
 
 
       console.log("=== PARSED ROSTER CHECK ===");
@@ -1151,13 +1322,19 @@ updateStats();
 renderPreview();
 refreshExportButtons();
 
+diagnostics.stage = parsed.length ? "Event reconciliation completed" : "No roster events recognized";
+diagnostics.finalEventCount = state.events.length;
+diagnostics.generatedEventCount = state.events.filter(event => event.source === "generated").length;
+diagnostics.error = parsed.length ? null : "No roster events were recognized in the extracted text.";
+showDiagnostics(parsed.length === 0);
+
 setStatus(
-    "Roster parsed successfully.\n\n" +
-    buildSummary(state.events) +
+    (parsed.length ? "Roster parsed successfully.\n\n" : "Roster text processed, but no roster events were recognized.\n\n") +
+    buildSummary(state.events, parsed) +
     (reconciliation.conflictCount
       ? `\n\n${reconciliation.conflictCount} predicted wrap day conflict${reconciliation.conflictCount === 1 ? "" : "s"} found. The published roster takes precedence; see event notes.`
       : ""),
-    reconciliation.conflictCount ? "warn" : state.events.length ? "ok" : "warn");
+    reconciliation.conflictCount || parsed.length === 0 ? "warn" : state.events.length ? "ok" : "warn");
 
 }
 
@@ -1173,6 +1350,9 @@ setStatus(
   });
 
   const pdf = await loadingTask.promise;
+  if (state.diagnostics) {
+  state.diagnostics.pdfPageCount = pdf.numPages;
+  }
   const pages = [];
 
   for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
@@ -1433,6 +1613,8 @@ console.log("PARSING DAY:", isoDate, "| BODY:", body);
 
       if (isFL8 && chronology.month === null) {
         year = findYearMatchingWeekday(day, month, weekday, referenceYear);
+      } else {
+        year = findClosestYearMatchingWeekday(day, month, weekday, year, referenceYear);
       }
 
       const date = new Date(Date.UTC(year, month - 1, day));
@@ -1459,7 +1641,12 @@ console.log("PARSING DAY:", isoDate, "| BODY:", body);
     }
 
     function findYearMatchingWeekday(day, month, weekday, referenceYear) {
-      for (let year = referenceYear; year <= referenceYear + 2; year++) {
+      const candidateYears = Array.from({ length: 5 }, (_, index) => referenceYear + index - 2)
+        .sort((a, b) =>
+          Math.abs(a - referenceYear) - Math.abs(b - referenceYear) || a - b
+        );
+
+      for (const year of candidateYears) {
         const date = new Date(Date.UTC(year, month - 1, day));
         if (
           date.getUTCFullYear() === year &&
@@ -1474,6 +1661,28 @@ console.log("PARSING DAY:", isoDate, "| BODY:", body);
       throw new Error(
         `Could not resolve FL8 date ${weekday} ${pad(day)} ${Object.keys(MONTHS).find(key => MONTHS[key] === month)} from roster reference year ${referenceYear}.`
       );
+    }
+
+    function findClosestYearMatchingWeekday(day, month, weekday, expectedYear, referenceYear) {
+      const candidates = [...new Set([
+        expectedYear,
+        expectedYear - 1,
+        expectedYear + 1,
+        referenceYear,
+        referenceYear - 1,
+        referenceYear + 1
+      ])].sort((a, b) =>
+        Math.abs(a - expectedYear) - Math.abs(b - expectedYear) ||
+        Math.abs(a - referenceYear) - Math.abs(b - referenceYear)
+      );
+
+      return candidates.find(year => {
+        const date = new Date(Date.UTC(year, month - 1, day));
+        return date.getUTCFullYear() === year &&
+          date.getUTCMonth() === month - 1 &&
+          date.getUTCDate() === day &&
+          WEEKDAYS[date.getUTCDay()] === weekday.toUpperCase();
+      }) || expectedYear;
     }
 
     function insertDownrouteEvents(events) {
@@ -1857,19 +2066,21 @@ function parseSingleAllDayFromBlock(body, isoDate) {
     }
 }
 
-    function buildSummary(events) {
-      const total = events.length;
-      const flightCount = events.filter(e => e.type === "flight").length;
-      const downrouteCount = events.filter(e => e.type === "downroute").length;
-      const timedDutyCount = events.filter(e => e.type === "timed_duty").length;
-      const allDayCount = events.filter(e => e.type === "all_day_duty").length;
+    function buildSummary(events, rosterEvents = events) {
+      const generatedCount = events.filter(event => event.source === "generated").length;
+      const flightCount = rosterEvents.filter(event => event.type === "flight").length;
+      const downrouteCount = rosterEvents.filter(event => event.type === "downroute").length;
+      const timedDutyCount = rosterEvents.filter(event => event.type === "timed_duty").length;
+      const allDayCount = rosterEvents.filter(event => event.type === "all_day_duty").length;
 
       return [
-        `Parsed ${total} event${total === 1 ? "" : "s"}.`,
+        `Roster events parsed: ${rosterEvents.length}`,
         `Flights: ${flightCount}`,
         `Downroute: ${downrouteCount}`,
         `Timed duties: ${timedDutyCount}`,
         `All-day duties: ${allDayCount}`,
+        `Generated planning events: ${generatedCount}`,
+        `Total events ready to export: ${events.length}`,
         `Day blocks detected: ${state.dayBlocks.length}`
       ].join("\n");
     }
@@ -2090,13 +2301,13 @@ console.log(ics.substring(0, 200));
       state.events = [];
       state.dayBlocks = [];
       state.rawText = "";
+      state.diagnostics = null;
       els.fileName.textContent = "No file selected";
       els.pastedRosterText.value = "";
-      els.debugRawText.value = "";
-      els.debugBlocks.value = "";
       updateStats();
       renderPreview();
       refreshExportButtons();
+      showDiagnostics(false);
       setStatus("Cached roster data cleared on this device.", "warn");
     }
 

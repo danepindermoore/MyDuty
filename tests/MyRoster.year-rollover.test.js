@@ -8,11 +8,11 @@ const rosterScriptPath = path.join(__dirname, "..", "assets", "js", "MyRoster", 
 const rosterScript = fs.readFileSync(rosterScriptPath, "utf8")
   .replace(/^init\(\);\s*$/m, "");
 
-function loadParser() {
+function loadParser(BA_ROSTER_DATA = {}) {
   const context = {
     document: { getElementById: () => ({}) },
     FBP: { createPage: () => {} },
-    BA_ROSTER_DATA: {},
+    BA_ROSTER_DATA,
     console
   };
   vm.runInNewContext(
@@ -73,4 +73,44 @@ test("weekday labels reject dates inconsistent with the roster", () => {
     () => parser.parseRosterBlocks(["FRI 01 JAN Clear at 1600 (THU 01 JAN) Local Time LHR 0800 BA124 JFK LHR 1500"], 2027),
     /Roster weekday mismatch/
   );
+});
+
+test("weekday labels resolve a December date back to the roster reference year", () => {
+  const parser = loadParser();
+  const events = parser.parseRosterBlocks([
+    "FRI 01 JAN 0800 BA124 JFK LHR 1500",
+    "WED 16 DEC 0800 BA123 LHR JFK 1200"
+  ], 2026);
+  const flights = events.filter(event => event.type === "flight");
+
+  assert.deepEqual(Array.from(flights, event => event.date), ["2026-12-16", "2027-01-01"]);
+});
+
+test("FL8 dates can begin before the reference year and roll forward independently", () => {
+  const parser = loadParser({
+    "PT TIME NON WORKING FL8": {
+      eventType: "allday",
+      calendarTitle: "PT TIME NON WORKING"
+    }
+  });
+  const text = [
+    "Roster for cabin crew 01 JAN 27 onwards",
+    "MON 28 DEC PT TIME NON WORKING FL8",
+    "MON 04 JAN PT TIME NON WORKING FL8",
+    "MON 03 MAY PT TIME NON WORKING FL8",
+    "WED 16 DEC 0800 BA123 LHR JFK 1200",
+    "FRI 01 JAN 0800 BA124 JFK LHR 1500"
+  ].join(" ");
+  const referenceYear = parser.extractRosterYear(text);
+  const events = parser.parseRosterBlocks(parser.splitIntoDayBlocks(text), referenceYear);
+  const fl8Dates = events
+    .filter(event => event.title === "PT TIME NON WORKING")
+    .map(event => event.date);
+  const flightDates = events
+    .filter(event => event.type === "flight")
+    .map(event => event.date);
+
+  assert.equal(referenceYear, 2027);
+  assert.deepEqual(Array.from(fl8Dates), ["2026-12-28", "2027-01-04", "2027-05-03"]);
+  assert.deepEqual(Array.from(flightDates), ["2026-12-16", "2027-01-01"]);
 });
