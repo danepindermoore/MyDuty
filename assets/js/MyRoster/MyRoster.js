@@ -4,6 +4,8 @@
       JUL: 7, AUG: 8, SEP: 9, OCT: 10, NOV: 11, DEC: 12
     };
 
+    const WEEKDAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+
     const RANKS = ["CCW", "IFL", "IFM"];
 
     const airportByCode = {
@@ -554,7 +556,13 @@ function addWrapDay(events, baseDate, offsetDays) {
 
         crew: [],
 
-        notes: "",
+        wrapDay: true,
+
+        dutyClassification: "OFF_DUTY",
+
+        notes: "Wrap day",
+
+        metadata: { wrapDay: true },
 
         startLocal: null,
 
@@ -616,6 +624,8 @@ function generateFutureDutyEvents() {
                     allDay: true,
 
                     crew: [],
+
+                    dutyClassification: normalizeDutyClassification(duty.type),
 
                     notes: "",
 
@@ -1027,6 +1037,8 @@ function generateFuturePTEvents(rosterEvents) {
 
     crew: [],
 
+    dutyClassification: normalizeDutyClassification(block.dutyCode),
+
     notes: "",
 
     startLocal: null,
@@ -1073,7 +1085,17 @@ function generateFuturePTEvents(rosterEvents) {
         return;
       }
 
-      const parsed = parseRosterBlocks(state.dayBlocks, year);
+      let parsed;
+      try {
+        parsed = parseRosterBlocks(state.dayBlocks, year);
+      } catch (error) {
+        state.events = [];
+        updateStats();
+        renderPreview();
+        refreshExportButtons();
+        setStatus(`Roster date validation failed: ${error.message}`, "err");
+        return;
+      }
 
 
       console.log("=== PARSED ROSTER CHECK ===");
@@ -1090,49 +1112,21 @@ function generateFuturePTEvents(rosterEvents) {
 
 
       const generatedFutureDutyEvents = generateFutureDutyEvents();
-      const generatedWrapDayDates = new Set(
-        generatedFutureDutyEvents
-          .filter(event => event.title === "OFF DUTY" && event.source === "generated")
-          .map(event => event.date)
+      const reconciliation = reconcileRosterAndGeneratedEvents(parsed, generatedFutureDutyEvents);
+      const reconciledRosterEvents = reconciliation.rosterEvents;
+      const uniqueGeneratedFutureDutyEvents = removeDuplicateGeneratedEvents(
+        reconciliation.generatedEvents
       );
-
-      // Keep the existing wrap-day UID if a refreshed roster also parses an
-      // all-day event on that date. This lets iCloud update the same event
-      // even when its source changes from generated to roster data.
-      for (const event of parsed) {
-        if (!event.allDay || !generatedWrapDayDates.has(event.date)) continue;
-        const stableUid = `future_off_duty|${event.date}`;
-        event.uidBase = stableUid;
-        event.fingerprint = stableUid;
-      }
-
-      const parsedAllDayDates = new Set(
-        parsed.filter(event => event.allDay).map(event => event.date)
-      );
-      const filteredGeneratedFutureDutyEvents = generatedFutureDutyEvents.filter(generated => {
-        if (generated.title === "OFF DUTY" && parsedAllDayDates.has(generated.date)) {
-          return false;
-        }
-        return !parsed.some(real =>
-          real.type === generated.type &&
-          real.date === generated.date &&
-          real.title === generated.title);
-      });
-
-      const uniqueGeneratedFutureDutyEvents = removeDuplicateGeneratedEvents(filteredGeneratedFutureDutyEvents);
-      const generatedPTEvents = generateFuturePTEvents(parsed);
+      const generatedPTEvents = generateFuturePTEvents(reconciledRosterEvents);
       const filteredGeneratedPTEvents = generatedPTEvents.filter(generated => {
 
-    return !parsed.some(real =>
-
-        real.type === generated.type &&        
-        real.date === generated.date &&
-        real.title === generated.title);
+    return !reconciledRosterEvents.some(real =>
+        sameAllDayDuty(real, generated));
 
 });
 
 state.events = [
-    ...parsed,
+    ...reconciledRosterEvents,
     ...filteredGeneratedPTEvents,
     ...uniqueGeneratedFutureDutyEvents
 ];
@@ -1159,8 +1153,11 @@ refreshExportButtons();
 
 setStatus(
     "Roster parsed successfully.\n\n" +
-    buildSummary(state.events),
-    state.events.length ? "ok" : "warn");
+    buildSummary(state.events) +
+    (reconciliation.conflictCount
+      ? `\n\n${reconciliation.conflictCount} predicted wrap day conflict${reconciliation.conflictCount === 1 ? "" : "s"} found. The published roster takes precedence; see event notes.`
+      : ""),
+    reconciliation.conflictCount ? "warn" : state.events.length ? "ok" : "warn");
 
 }
 
@@ -1210,13 +1207,18 @@ setStatus(
     }
 
     function extractRosterYear(text) {
-      const m = text.match(/Roster for .*?(\d{1,2})\s+([A-Z]{3})\s+(\d{2})\s+onwards/i);
-      if (m) return 2000 + Number(m[3]);
+      const m = text.match(/Roster for .*?(\d{1,2})\s+([A-Z]{3})\s+(\d{2,4})\s+onwards/i);
+      if (m) return normalizeRosterYear(m[3]);
 
-      const m2 = text.match(/\b(\d{2})\s+onwards\b/i);
-      if (m2) return 2000 + Number(m2[1]);
+      const m2 = text.match(/\b(\d{2,4})\s+onwards\b/i);
+      if (m2) return normalizeRosterYear(m2[1]);
 
       return inferRosterYearFromCurrentDate(text);
+    }
+
+    function normalizeRosterYear(yearText) {
+      const year = Number(yearText);
+      return year < 100 ? 2000 + year : year;
     }
 
     function inferRosterYearFromCurrentDate(text) {
@@ -1267,6 +1269,8 @@ setStatus(
       const events = [];
       let currentMonth = null;
       let currentYear = baseYear;
+      let fl8CurrentMonth = null;
+      let fl8CurrentYear = baseYear;
  
  console.log("=== ROSTER PARSER START ===");
   console.log("Total day blocks:", blocks.length);
@@ -1285,11 +1289,28 @@ setStatus(
         const monthNum = MONTHS[monthAbbr];
         if (!monthNum) continue;
 
-        if (currentMonth && monthNum < currentMonth) currentYear += 1;
-        currentMonth = monthNum;
-
-        const isoDate = `${currentYear}-${pad(monthNum)}-${pad(day)}`;
         const body = normalizeSpaces(dayMatch[4] || "");
+        const isFL8 = /\bPT TIME NON WORKING FL8\b/i.test(body);
+        const chronology = isFL8
+          ? { month: fl8CurrentMonth, year: fl8CurrentYear }
+          : { month: currentMonth, year: currentYear };
+        const resolvedDate = resolveRosterDate(
+          dayMatch[1],
+          day,
+          monthNum,
+          chronology,
+          isFL8,
+          baseYear
+        );
+        const isoDate = resolvedDate.isoDate;
+
+        if (isFL8) {
+          fl8CurrentMonth = resolvedDate.month;
+          fl8CurrentYear = resolvedDate.year;
+        } else {
+          currentMonth = resolvedDate.month;
+          currentYear = resolvedDate.year;
+        }
         
 console.log("PARSING DAY:", isoDate, "| BODY:", body);
 
@@ -1316,12 +1337,23 @@ console.log("PARSING DAY:", isoDate, "| BODY:", body);
         }
 
         const clearMatch = body.match(
-          /Clear at\s+(\d{4})(?:\s+\(\s*(?:MON|TUE|WED|THU|FRI|SAT|SUN)\s+\d{1,2}\s+[A-Z]{3}\))?\s+Local Time\s+(LHR|LGW)\b/i
+          /Clear at\s+(\d{4})(?:\s+\(\s*(MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})\))?\s+Local Time\s+(LHR|LGW)\b/i
         );
         if (clearMatch) {
+          if (clearMatch[2]) {
+            const [clearYear, clearMonth] = isoDate.split("-").map(Number);
+            resolveRosterDate(
+              clearMatch[2],
+              Number(clearMatch[3]),
+              MONTHS[clearMatch[4].toUpperCase()],
+              { month: clearMonth, year: clearYear },
+              false,
+              clearYear
+            );
+          }
           pendingClear = {
             time: clearMatch[1],
-            base: clearMatch[2].toUpperCase()
+            base: clearMatch[5].toUpperCase()
           };
         }
 
@@ -1393,6 +1425,55 @@ console.log("PARSING DAY:", isoDate, "| BODY:", body);
       for (const evt of withDownroute) finalizeEvent(evt);
       withDownroute.sort(compareEvents);
       return withDownroute;
+    }
+
+    function resolveRosterDate(weekday, day, month, chronology, isFL8, referenceYear) {
+      let year = chronology.year;
+      if (chronology.month && month < chronology.month) year += 1;
+
+      if (isFL8 && chronology.month === null) {
+        year = findYearMatchingWeekday(day, month, weekday, referenceYear);
+      }
+
+      const date = new Date(Date.UTC(year, month - 1, day));
+      if (
+        date.getUTCFullYear() !== year ||
+        date.getUTCMonth() !== month - 1 ||
+        date.getUTCDate() !== day
+      ) {
+        throw new Error(`Invalid roster date: ${weekday} ${day} ${Object.keys(MONTHS).find(key => MONTHS[key] === month)} ${year}.`);
+      }
+
+      const actualWeekday = WEEKDAYS[date.getUTCDay()];
+      if (actualWeekday !== weekday.toUpperCase()) {
+        throw new Error(
+          `Roster weekday mismatch: ${weekday} ${pad(day)} ${Object.keys(MONTHS).find(key => MONTHS[key] === month)} ${year} is ${actualWeekday}.`
+        );
+      }
+
+      return {
+        isoDate: `${year}-${pad(month)}-${pad(day)}`,
+        month,
+        year
+      };
+    }
+
+    function findYearMatchingWeekday(day, month, weekday, referenceYear) {
+      for (let year = referenceYear; year <= referenceYear + 2; year++) {
+        const date = new Date(Date.UTC(year, month - 1, day));
+        if (
+          date.getUTCFullYear() === year &&
+          date.getUTCMonth() === month - 1 &&
+          date.getUTCDate() === day &&
+          WEEKDAYS[date.getUTCDay()] === weekday.toUpperCase()
+        ) {
+          return year;
+        }
+      }
+
+      throw new Error(
+        `Could not resolve FL8 date ${weekday} ${pad(day)} ${Object.keys(MONTHS).find(key => MONTHS[key] === month)} from roster reference year ${referenceYear}.`
+      );
     }
 
     function insertDownrouteEvents(events) {
@@ -1488,7 +1569,8 @@ function parseSingleAllDayFromBlock(body, isoDate) {
                 match[2],
                 match[3],
                 currentYear,
-                currentMonth
+                currentMonth,
+                match[1]
             );
         }
 
@@ -1498,11 +1580,19 @@ function parseSingleAllDayFromBlock(body, isoDate) {
 
 }
 
-    function buildAllDayRange(title, startIsoDate, endDay, endMonthAbbr, currentYear, currentMonth) {
+    function buildAllDayRange(title, startIsoDate, endDay, endMonthAbbr, currentYear, currentMonth, endWeekday) {
       const start = parseISODate(startIsoDate);
       const endMonth = MONTHS[endMonthAbbr.toUpperCase()];
       let endYear = currentYear;
       if (endMonth < currentMonth) endYear += 1;
+
+      if (endWeekday) {
+        const resolvedEnd = resolveRosterDate(endWeekday, Number(endDay), endMonth, {
+          month: currentMonth,
+          year: currentYear
+        }, false, currentYear);
+        endYear = resolvedEnd.year;
+      }
 
       const endDate = new Date(endYear, endMonth - 1, Number(endDay));
       const out = [];
@@ -1639,7 +1729,9 @@ function parseSingleAllDayFromBlock(body, isoDate) {
     function dedupeEvents(events) {
       const seen = new Set();
       return events.filter(evt => {
-        const key = JSON.stringify([evt.type, evt.date, evt.title, evt.startLocal, evt.endLocal, evt.location || ""]);
+        const key = evt.allDay
+          ? JSON.stringify([evt.type, evt.date, normalizeDutyClassification(evt)])
+          : JSON.stringify([evt.type, evt.date, evt.title, evt.startLocal, evt.endLocal, evt.location || ""]);
         if (seen.has(key)) return false;
         seen.add(key);
         return true;
@@ -1647,9 +1739,98 @@ function parseSingleAllDayFromBlock(body, isoDate) {
     }
 
     function finalizeEvent(evt) {
+      if (evt.allDay) {
+        evt.dutyClassification = normalizeDutyClassification(evt);
+      }
       evt.uidBase = buildUIDBase(evt);
       evt.dayKey = evt.date;
       evt.fingerprint = evt.uidBase;
+    }
+
+    function normalizeDutyClassification(eventOrTitle) {
+      const value = typeof eventOrTitle === "string"
+        ? eventOrTitle
+        : eventOrTitle?.dutyClassification || eventOrTitle?.dutyCode || eventOrTitle?.title || "";
+      const normalized = normalizeSpaces(value)
+        .toUpperCase()
+        .replace(/[^A-Z0-9]+/g, "_")
+        .replace(/^_+|_+$/g, "");
+      return normalized === "OFF" || normalized === "OFF_DUTY" ? "OFF_DUTY" : normalized;
+    }
+
+    function sameAllDayDuty(first, second) {
+      const firstClassification = normalizeDutyClassification(first || "");
+      const secondClassification = normalizeDutyClassification(second || "");
+      return Boolean(
+        first &&
+        second &&
+        first.allDay &&
+        second.allDay &&
+        first.date === second.date &&
+        firstClassification &&
+        firstClassification === secondClassification
+      );
+    }
+
+    function mergePredictionIntoRoster(rosterEvent, predictedEvent) {
+      rosterEvent.uidBase = predictedEvent.uidBase;
+      rosterEvent.fingerprint = predictedEvent.fingerprint || predictedEvent.uidBase;
+      rosterEvent.dayKey = rosterEvent.date;
+      rosterEvent.wrapDay = Boolean(rosterEvent.wrapDay || predictedEvent.wrapDay);
+      rosterEvent.metadata = {
+        ...(predictedEvent.metadata || {}),
+        ...(rosterEvent.metadata || {}),
+        ...(predictedEvent.wrapDay ? { wrapDay: true } : {})
+      };
+      rosterEvent.notes = mergeEventNotes(predictedEvent.notes, rosterEvent.notes);
+    }
+
+    function mergeEventNotes(...notes) {
+      return [...new Set(notes.filter(Boolean))].join("\n\n");
+    }
+
+    function reconcileRosterAndGeneratedEvents(rosterEvents, generatedEvents) {
+      const reconciledRosterEvents = rosterEvents.slice();
+      const retainedGeneratedEvents = [];
+      const conflictDates = new Set();
+
+      for (const generated of generatedEvents) {
+        if (!generated.allDay) {
+          retainedGeneratedEvents.push(generated);
+          continue;
+        }
+
+        const matchingRosterDuty = reconciledRosterEvents.find(event =>
+          sameAllDayDuty(event, generated)
+        );
+        if (matchingRosterDuty) {
+          mergePredictionIntoRoster(matchingRosterDuty, generated);
+          continue;
+        }
+
+        if (generated.wrapDay) {
+          const publishedDuty = reconciledRosterEvents.find(event =>
+            event.date === generated.date &&
+            event.type !== "downroute" &&
+            event.source !== "generated"
+          );
+          if (publishedDuty) {
+            mergePredictionIntoRoster(publishedDuty, generated);
+            publishedDuty.reconciliationWarning =
+              `Predicted wrap day conflicts with published duty "${publishedDuty.title}". The published roster is authoritative.`;
+            conflictDates.add(generated.date);
+            continue;
+          }
+        }
+
+        retainedGeneratedEvents.push(generated);
+      }
+
+      return {
+        rosterEvents: reconciledRosterEvents,
+        generatedEvents: retainedGeneratedEvents,
+        conflictCount: conflictDates.size
+      };
     }
 
    function classifyEventsAgainstHistory(events) {
@@ -1712,6 +1893,7 @@ function parseSingleAllDayFromBlock(body, isoDate) {
           evt.title,
           evt.location || "",
           evt.notes || "",
+          evt.reconciliationWarning || "",
           evt.flightNo || "",
           evt.from || "",
           evt.to || "",
@@ -1730,8 +1912,11 @@ function parseSingleAllDayFromBlock(body, isoDate) {
 
       const rows = filtered.map(evt => {
         const typeBadge = renderTypeBadge(evt.type);
-        const statusText = renderStatusText(evt.importStatus);
-        const notes = evt.notes ? escapeHtml(evt.notes).replace(/\n/g, "<br>") : "—";
+        const statusText = renderStatusText(
+          evt.reconciliationWarning ? "conflict" : evt.importStatus
+        );
+        const notes = mergeEventNotes(evt.notes, evt.reconciliationWarning);
+        const renderedNotes = notes ? escapeHtml(notes).replace(/\n/g, "<br>") : "—";
         const start = evt.allDay ? "All day" : formatLocalDisplay(evt.startLocal);
         const end = evt.allDay ? "All day" : formatLocalDisplay(evt.endLocal);
 
@@ -1744,7 +1929,7 @@ function parseSingleAllDayFromBlock(body, isoDate) {
             <td>${escapeHtml(start)}</td>
             <td>${escapeHtml(end)}</td>
             <td>${statusText}</td>
-            <td>${notes}</td>
+            <td>${renderedNotes}</td>
           </tr>
         `;
       }).join("");
@@ -1761,6 +1946,7 @@ function parseSingleAllDayFromBlock(body, isoDate) {
     }
 
     function renderStatusText(status) {
+      if (status === "conflict") return `<span class="state-changed">Conflict</span>`;
       if (status === "new") return `<span class="state-new">New</span>`;
       if (status === "unchanged") return `<span class="state-unchanged">Unchanged</span>`;
       if (status === "changed") return `<span class="state-changed">Changed</span>`;
@@ -1851,6 +2037,17 @@ console.log(ics.substring(0, 200));
         lines.push("BEGIN:VEVENT");
         lines.push(...foldICSLine(`UID:${escapeICS(evt.uidBase)}@roster-calendar`));
         lines.push(...foldICSLine(`SUMMARY:${escapeICS(evt.title)}`));
+        if (evt.dutyClassification) {
+          lines.push(...foldICSLine(`X-MYROSTER-DUTY-CLASS:${escapeICS(evt.dutyClassification)}`));
+        }
+        if (evt.wrapDay) {
+          lines.push("X-MYROSTER-WRAP-DAY:TRUE");
+        }
+        if (evt.metadata && Object.keys(evt.metadata).length) {
+          lines.push(...foldICSLine(
+            `X-MYROSTER-METADATA:${escapeICS(JSON.stringify(evt.metadata))}`
+          ));
+        }
 
         if (evt.location) {
           lines.push(...foldICSLine(`LOCATION:${escapeICS(evt.location)}`));
@@ -1869,8 +2066,9 @@ console.log(ics.substring(0, 200));
           lines.push(`DTEND:${formatICSDateTimeUTC(fallbackEndUtcMs)}`);
         }
 
-        if (evt.notes) {
-          lines.push(...foldICSLine(`DESCRIPTION:${escapeICS(evt.notes)}`));
+        const description = mergeEventNotes(evt.notes, evt.reconciliationWarning);
+        if (description) {
+          lines.push(...foldICSLine(`DESCRIPTION:${escapeICS(description)}`));
         }
 
         lines.push(`DTSTAMP:${formatICSUtcNow()}`);
@@ -1949,6 +2147,7 @@ console.log(ics.substring(0, 200));
       return {
         type: "all_day_duty",
         title,
+        dutyClassification: normalizeDutyClassification(title),
         location: "",
         date,
         allDay: true,
